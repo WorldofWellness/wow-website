@@ -635,7 +635,7 @@ img{max-width:100%}
       <div class="blk rv" style="background:var(--cyan)">You've always wanted to try a cold plunge and never had the chance</div>
       <div class="blk rv d1" style="background:var(--orange)">You train hard and want to recover smarter</div>
       <div class="blk rv d2" style="background:var(--mag)">You're curious about biohacking and want to try it before you buy it</div>
-      <div class="blk rv" style="background:var(--yellow)">You want a Sunday with your partner or friends that isn't brunch</div>
+      <div class="blk rv" style="background:var(--yellow)"><span>You want a <span data-ev="weekday"></span> with your partner or friends that isn't brunch</span></div>
       <div class="blk rv d1" style="background:var(--volt)">You're just getting started and want a place where nobody judges</div>
     </div>
     <p class="belong rv">You don't need to be fit to belong here. You just need to want to feel better.</p>
@@ -1260,6 +1260,7 @@ img{max-width:100%}
       dateDay:f({weekday:'short',month:'short',day:'numeric'}),
       dateShort:f({month:'short',day:'numeric'}),
       month:f({month:'long'}),
+      weekday:f({weekday:'long'}),
       time:e.time,venueName:e.venueName,city:e.city,venue:e.venueName+', '+e.city,address:e.address,
       price:money(e.price),squadPrice:e.squadPrice!=null?money(e.squadPrice):'',
       capacity:Number(e.capacity).toLocaleString('en-US'),priceStepNote:e.priceStepNote||'',
