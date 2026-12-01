@@ -440,8 +440,10 @@ img{max-width:100%}
 @media (max-width:480px){.reach .stat{min-height:170px;padding:22px 20px}.reach .stat b{font-size:clamp(48px,13vw,64px)}.reach .stat span{font-size:16px}}
 .history{margin-top:12px;background:var(--ink-2);border-radius:32px;padding:clamp(22px,3vw,36px)}
 .history-h{margin:0 0 16px;font-weight:800;font-size:17px;color:var(--heat)}
-.history-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-@media (max-width:760px){.history-row{grid-template-columns:minmax(0,1fr)}}
+.history-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:960px){.history-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.history-row{grid-template-columns:minmax(0,1fr)}}
+.hist-t{background:var(--heat)!important;color:var(--ink)}.hist-t b,.hist-t small{color:var(--ink)!important}
 .hist{background:var(--ink);border-radius:22px;padding:18px 20px;display:flex;flex-direction:column;gap:2px;transition:transform .25s,background-color .25s}
 .hist:hover{transform:translateY(-4px) rotate(-1deg);background:var(--ink-3)}
 .hist span{font-weight:800;font-size:17px}
@@ -572,6 +574,63 @@ img{max-width:100%}
 .close .btn-dark{background:var(--ink);color:var(--white)}.close .btn-dark:hover{background:var(--heat);color:var(--ink)}
 .close .btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2.5px var(--ink)}.close .btn-line:hover{background:var(--ink);color:var(--white)}
 .qa .ans{color:#D6D6D6}
+
+/* round 3 */
+.top{background:var(--ink)}
+.cap{line-height:1.02}
+.big.long{line-height:1.04}
+.pain-old{line-height:1.08}
+.story-h{line-height:1}
+.close .cap{line-height:1}
+.fit-c .cap,.sys-c .cap,.two .cap{line-height:1.02}
+.pk-title .pk-blurb{line-height:1.02}
+.pf{background:var(--ink-3)}
+.sys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:40px}
+@media (max-width:860px){.sys{grid-template-columns:minmax(0,1fr)}}
+.sys-c{border-radius:36px;padding:clamp(24px,3vw,38px)}
+.sys-c .cap{font-size:clamp(36px,3.6vw,56px);margin-bottom:22px}
+.sys-we{background:var(--heat);color:var(--ink)}
+.sys-you{background:var(--ink-2);color:var(--white);box-shadow:inset 0 0 0 2px var(--ink-3)}
+.sys-c ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+.sys-c li{display:flex;gap:14px;align-items:flex-start;transition:transform .25s}
+.sys-c li:hover{transform:translateX(6px)}
+.sys-c .n{flex:0 0 40px;height:40px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-size:22px;background:var(--ink);color:var(--heat)}
+.sys-you .n{background:var(--mag);color:var(--ink)}
+.sys-c b{display:block;font-size:19px;font-weight:800;margin-top:7px}
+.sys-c li p{margin:4px 0 0;font-size:17px;line-height:1.45}
+.sys-we li p{color:#142020}.sys-you li p{color:#CFCFCF}
+.sys-end{margin:24px 0 0;font-family:var(--display);text-transform:uppercase;font-size:clamp(26px,2.4vw,36px);line-height:1.05;color:var(--volt)}
+.two{margin-top:12px;background:var(--volt);color:var(--ink);border-radius:36px;padding:clamp(24px,3vw,38px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:20px 32px;align-items:center}
+@media (max-width:960px){.two{grid-template-columns:minmax(0,1fr)}}
+.two .cap{font-size:clamp(40px,4.4vw,72px)}
+.two p:not(.cap){margin:0;font-size:18px;font-weight:600;line-height:1.5}
+.two .btn-dark{background:var(--ink);color:var(--white)}.two .btn-dark:hover{background:var(--mag);color:var(--ink)}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:12px;margin-top:36px}
+@media (max-width:900px){.calc{grid-template-columns:minmax(0,1fr)}}
+.calc-in{background:var(--ink);border-radius:30px;padding:clamp(20px,2.6vw,30px);display:flex;flex-direction:column;gap:18px}
+.calc-in label{display:flex;flex-direction:column;gap:8px;font-weight:800;font-size:16px}
+.field{display:flex;align-items:center;gap:10px;background:var(--ink-2);border-radius:18px;padding:0 16px;box-shadow:inset 0 0 0 2px var(--ink-3);transition:box-shadow .2s}
+.field:focus-within{box-shadow:inset 0 0 0 2.5px var(--heat)}
+.field i{font-style:normal;color:#A9A9A9;font-weight:700}
+.field input,.field select{flex:1;min-width:0;background:transparent;border:0;color:var(--white);font:800 24px/1 var(--body);padding:14px 0;outline:none}
+.field select{font-size:19px;appearance:none;cursor:pointer}
+.field.sel::after{content:"▾";color:var(--heat);font-size:18px}
+.field select option{background:#151515;color:#fff}
+.calc-out{background:var(--volt);color:var(--ink);border-radius:30px;padding:clamp(20px,2.6vw,30px)}
+.chain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.chain li{display:flex;flex-direction:column;padding:12px 0;position:relative}
+.chain li+li{border-top:2px dashed rgba(10,10,10,.25)}
+.chain li+li::before{content:"↓";position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--volt);padding:0 10px;font-weight:800;font-size:18px}
+.chain small{font-size:15px;font-weight:800}
+.chain b{font-family:var(--display);font-weight:400;font-size:clamp(40px,4vw,60px);line-height:1.02;font-variant-numeric:tabular-nums}
+.chain span{font-weight:700;font-size:16px}
+.chain .big-out b{font-size:clamp(64px,7vw,110px);line-height:1}
+.chain .big-out span{font-family:var(--display);text-transform:uppercase;font-weight:400;font-size:clamp(26px,2.6vw,38px);line-height:1.05;background:var(--ink);color:var(--volt);align-self:flex-start;padding:6px 14px;border-radius:14px;margin-top:6px}
+.fine{margin:18px 0 0;font-size:15px;line-height:1.5;color:#A9A9A9;max-width:80ch}
+
+.phero h1,.phero h1 .w{line-height:1.08!important}
+.phero h1{letter-spacing:.01em}
+@media (max-width:480px){.phero .btn-xl{white-space:nowrap;font-size:16px;padding:0 20px}}
 </style>
 </head>
 <body>
@@ -589,7 +648,7 @@ img{max-width:100%}
 <section class="wrap" aria-labelledby="h1">
     <div class="phero">
       <p class="intro in">One afternoon. Your own branded zone. A crowd that came to try new things, not walk past them.</p>
-      <div class="shot in d2"><img src="img/p86.jpg" alt="The Waters of Olympus vendor booth at WOW"></div>
+      <div class="shot in d2"><img decoding="async" src="img/lp/p86.webp" alt="The Waters of Olympus vendor booth at WOW"></div>
       <div>
         <p class="eyebrow in">Vendor spots · $500</p>
         <h1 id="h1" class="big long words" style="margin-top:12px">Put your brand in front of 600 health-focused buyers for $500</h1>
@@ -599,7 +658,7 @@ img{max-width:100%}
     </div>
   </section>
   <div class="wrap">
-    <p class="proofbar rv"><span><b>1,600+</b> guests across our first 3 events</span><span><b>625</b> at the last one</span><span><b>30+</b> brands on the lawn</span></p>
+    <p class="proofbar rv"><span><b>1,800+</b> guests across our first 3 events</span><span><b>650</b> at the last one</span><span><b>30+</b> brands on the lawn</span></p>
   </div>
   <div class="marq-wrap" aria-hidden="true" style="margin-top:20px">
     <div class="marq" style="font-size:clamp(40px,5vw,72px)"><span>Sauna</span><i class="dot" style="background:var(--mag)"></i><span>Cold plunge</span><i class="dot" style="background:var(--heat)"></i><span>Biohacking</span><i class="dot" style="background:var(--volt)"></i><span>Group fitness</span><i class="dot" style="background:var(--mag)"></i><span>Recovery tech</span><i class="dot" style="background:var(--heat)"></i><span>Food vendors</span><i class="dot" style="background:var(--volt)"></i><span>Live DJ</span><i class="dot" style="background:var(--mag)"></i><span>Wellness brands</span><i class="dot" style="background:var(--heat)"></i><span>Fitness challenges</span><i class="dot" style="background:var(--volt)"></i><span>Sauna</span><i class="dot" style="background:var(--mag)"></i><span>Cold plunge</span><i class="dot" style="background:var(--heat)"></i><span>Biohacking</span><i class="dot" style="background:var(--volt)"></i><span>Group fitness</span><i class="dot" style="background:var(--mag)"></i><span>Recovery tech</span><i class="dot" style="background:var(--heat)"></i><span>Food vendors</span><i class="dot" style="background:var(--volt)"></i><span>Live DJ</span><i class="dot" style="background:var(--mag)"></i><span>Wellness brands</span><i class="dot" style="background:var(--heat)"></i><span>Fitness challenges</span><i class="dot" style="background:var(--volt)"></i></div>
@@ -626,7 +685,7 @@ img{max-width:100%}
         <h2 id="offer-title" class="cap h2 rv">Everything you get for $500</h2>
         <p class="lede rv d1">One package. No upsell needed to show up and sell. Here's the whole thing.</p>
       </div>
-      <ul class="vs-list"><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>Your own branded vendor zone (10x10)</b><span>Sample, demo and sell on the spot</span></div></li><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>2 VIP passes</b><span>Bring your team</span></div></li><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>A social media mention</b><span>In front of the WOW Instagram audience</span></div></li><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>Your brand on the event ticketing website</b><span>Seen by guests when they buy their tickets</span></div></li><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>A room of 600 expected guests</b><span>1,600+ guests came to our first 3 events</span></div></li><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>A spot beside 30+ wellness brands</b><span>Credibility by association</span></div></li></ul>
+      <ul class="vs-list"><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>Your own branded vendor zone (10x10)</b><span>Sample, demo and sell on the spot</span></div></li><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>2 VIP passes</b><span>Bring your team</span></div></li><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>A social media mention</b><span>In front of the WOW Instagram audience</span></div></li><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>Your brand on the event ticketing website</b><span>Seen by guests when they buy their tickets</span></div></li><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>A room of 600 expected guests</b><span>1,800+ guests came to our first 3 events</span></div></li><li class="rv"><span class="vs-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b>A spot beside 30+ wellness brands</b><span>Credibility by association</span></div></li></ul>
       <div class="vs-total rv">
         <div><p>Your investment:</p><b>$500</b></div>
         <div class="buy-stack">
@@ -636,11 +695,32 @@ img{max-width:100%}
       </div>
     </div>
   </section>
-  <section class="wrap sec" aria-labelledby="math-title">
-    <div class="block math" style="background:var(--ink-2);color:var(--white)">
-      <h2 id="math-title" class="cap h2 rv">Do the math</h2>
-      <p class="lede rv d1" style="margin-top:18px;max-width:56ch">$500 for a room of 600 expected guests works out to about 83 cents a person. That is before you make a single sale on the day.</p>
-      <div class="m-row"><div class="m-c rv" style="--c:var(--heat)"><span>Vendor spot</span><b>$0.83</b><small>per expected guest</small></div></div>
+  <section class="wrap sec" id="roi" aria-labelledby="roi-title">
+    <div class="block roi" style="background:var(--ink-2);color:var(--white)">
+      <h2 id="roi-title" class="cap h2 rv" style="max-width:15ch">What if your vendor spot paid for itself?</h2>
+      <p class="lede rv d1" style="margin-top:18px;max-width:58ch">Here's a simple example from a wellness business. Change the numbers to match yours.</p>
+      <div class="calc" data-calc>
+        <div class="calc-in rv">
+          <label><span>What one client pays you per month</span><span class="field"><i>$</i><input type="number" inputmode="decimal" min="0" step="10" value="300" data-k="mo"></span></label>
+          <label><span>How many months a client stays</span><span class="field"><input type="number" inputmode="numeric" min="1" step="1" value="6" data-k="life"><i>months</i></span></label>
+          <label><span>New clients you win from the event</span><span class="field"><input type="number" inputmode="numeric" min="0" step="1" value="3" data-k="cust"><i>clients</i></span></label>
+          <label><span>Your package</span><span class="field sel"><select data-k="price"><option value="500" selected>Vendor spot · $500</option><option value="1500">Silver · $1,500</option><option value="3500">Gold · $3,500</option><option value="5000">Platinum · $5,000</option><option value="10000">Title · $10,000</option></select></span></label>
+        </div>
+        <div class="calc-out rv d1" aria-live="polite">
+          <ol class="chain">
+            <li><small>Your investment</small><b data-o="price">$500</b></li>
+            <li><small>New clients</small><b data-o="cust">3</b><span data-o="pct">That's only 0.5% of 600 expected guests</span></li>
+            <li><small>One new client is worth</small><b data-o="ltv">$1,800</b></li>
+            <li class="big-out"><small>Potential client revenue</small><b data-o="rev">$5,400</b><span data-o="mult">10.8x your investment</span></li>
+          </ol>
+        </div>
+      </div>
+      <p class="fine rv">This is an example, not a promise. Results aren't guaranteed: your offer, team, follow-up and sales process matter. That's exactly why we call it a system. And it's before any value from the brand exposure, content, relationships and referrals.</p>
+      <div class="cta-row rv" style="margin-top:22px">
+        <a class="btn b-lime" href="#packages">Pick my package <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn b-outw" href="mailto:HG@wowlakenona.com?subject=What%20one%20customer%20is%20worth%20to%20us" data-roi-mail>Send us your numbers</a>
+      </div>
+      <p class="fine" style="margin-top:12px">Tell us what one new customer is worth to you and we'll work out together which package makes the most sense. HG@wowlakenona.com</p>
     </div>
   </section>
   <section class="wrap sec" aria-labelledby="reach-title">
@@ -661,7 +741,8 @@ img{max-width:100%}
       <div class="history-row">
         <div class="hist"><span>WOW DNA Garage</span><b>565</b><small>attended</small></div>
         <div class="hist"><span>WOW Wave Hotel Garden</span><b>625</b><small>attended</small></div>
-        <div class="hist"><span>Across our first 3 events</span><b>1,600+</b><small>guests</small></div>
+        <div class="hist"><span>WOW After Dark</span><b>650</b><small>attended</small></div>
+        <div class="hist hist-t"><span>Across our first 3 events</span><b>1,800+</b><small>guests</small></div>
       </div>
     </div>
   </section>
@@ -671,15 +752,15 @@ img{max-width:100%}
       <p class="lede rv d1">Real photos from real WOW events. No stock, no actors. This is the crowd your brand meets.</p>
     </div>
     <div class="proof">
-      <figure class="pf pf-a rv"><img src="img/p64.jpg" alt="A packed mat class on the lawn at WOW" loading="lazy"></figure>
-      <figure class="pf rv d1"><img src="img/p30.jpg" alt="The HI Fitness booth at WOW" loading="lazy"></figure>
-      <figure class="pf rv d2"><img src="img/p123.jpg" alt="A guest jumping into the cold plunge" loading="lazy"></figure>
-      <figure class="pf rv"><img src="img/p106.jpg" alt="Guests at an apparel booth" loading="lazy"></figure>
-      <figure class="pf rv d1"><img src="img/p141.jpg" alt="Rows of riders in a spin class" loading="lazy"></figure>
-      <figure class="pf rv d2"><img src="img/p86.jpg" alt="The Waters of Olympus booth at WOW" loading="lazy"></figure>
-      <figure class="pf rv"><img src="img/p163.jpg" alt="A trampoline fitness challenge" loading="lazy"></figure>
-      <figure class="pf rv d1"><img src="img/p20.jpg" alt="Two guests with a brand's drinks" loading="lazy"></figure>
-      <figure class="pf rv d2"><img src="img/p93.jpg" alt="Healthy tacos from a food vendor" loading="lazy"></figure>
+      <figure class="pf pf-a rv"><img decoding="async" src="img/lp/p64.webp" alt="A packed mat class on the lawn at WOW" loading="lazy"></figure>
+      <figure class="pf rv d1"><img decoding="async" src="img/lp/p101.webp" alt="Two guests smiling between workouts at WOW" loading="lazy"></figure>
+      <figure class="pf rv d2"><img decoding="async" src="img/lp/p123.webp" alt="A guest jumping into the cold plunge" loading="lazy"></figure>
+      <figure class="pf rv"><img decoding="async" src="img/lp/p106.webp" alt="Guests at an apparel booth" loading="lazy"></figure>
+      <figure class="pf rv d1"><img decoding="async" src="img/lp/p141.webp" alt="Rows of riders in a spin class" loading="lazy"></figure>
+      <figure class="pf rv d2"><img decoding="async" src="img/lp/p86.webp" alt="The Waters of Olympus booth at WOW" loading="lazy"></figure>
+      <figure class="pf rv"><img decoding="async" src="img/lp/p163.webp" alt="A trampoline fitness challenge" loading="lazy"></figure>
+      <figure class="pf rv d1"><img decoding="async" src="img/lp/p20.webp" alt="Two guests with a brand's drinks" loading="lazy"></figure>
+      <figure class="pf rv d2"><img decoding="async" src="img/lp/p93.webp" alt="Healthy tacos from a food vendor" loading="lazy"></figure>
     </div>
   </section>
   <section class="sec" aria-labelledby="past-title" style="padding-top:clamp(60px,7vw,110px)">
@@ -699,7 +780,7 @@ img{max-width:100%}
   <section class="wrap sec flex apply" id="faq" aria-labelledby="faq-title">
     <div style="flex:1 1 320px"><h2 id="faq-title" class="cap h2 rv">Questions brands ask us</h2>
       <p class="lede rv d1" style="margin-top:20px">Don't see yours? Call or email us below and we'll answer it straight.</p></div>
-    <div class="qa"><div><button type="button" aria-expanded="true" aria-controls="ans-0"><span>Who comes to WOW?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-0">People who bought a ticket to spend an afternoon on sauna, cold plunge, fitness classes and wellness brands. 1,600+ guests came to our first 3 events, 625 came to the last one, and we expect 600+ at every event.</p></div><div><button type="button" aria-expanded="false" aria-controls="ans-1"><span>Can I sell on the day?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-1" hidden>Yes. Vendors sample, demo and sell on the spot.</p></div><div><button type="button" aria-expanded="false" aria-controls="ans-2"><span>How do I pay?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-2" hidden>Hit any Claim button and check out securely with Square. It takes about a minute.</p></div><div><button type="button" aria-expanded="false" aria-controls="ans-3"><span>What happens after I pay?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-3" hidden>Our team reaches out with the event details and next steps so you can plan your activation.</p></div><div><button type="button" aria-expanded="false" aria-controls="ans-4"><span>Can I get more than a booth?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-4" hidden>Yes. Ask us about sponsorship: a bigger activation space, a speaking slot and dedicated content. Email HG@wowlakenona.com or call (321) 487-9090.</p></div><div><button type="button" aria-expanded="false" aria-controls="ans-5"><span>Do you accept every brand?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-5" hidden>No. Every vendor and sponsor is reviewed. We turn away brands that make claims they can&#x27;t back up, hide risks or push gimmicks.</p></div></div>
+    <div class="qa"><div><button type="button" aria-expanded="true" aria-controls="ans-0"><span>Who comes to WOW?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-0">People who bought a ticket to spend an afternoon on sauna, cold plunge, fitness classes and wellness brands. 1,800+ guests came to our first 3 events, 650 came to WOW After Dark, and we expect 600+ at every event.</p></div><div><button type="button" aria-expanded="false" aria-controls="ans-1"><span>Can I sell on the day?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-1" hidden>Yes. Vendors sample, demo and sell on the spot.</p></div><div><button type="button" aria-expanded="false" aria-controls="ans-2"><span>How do I pay?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-2" hidden>Hit any Claim button and check out securely with Square. It takes about a minute.</p></div><div><button type="button" aria-expanded="false" aria-controls="ans-3"><span>What happens after I pay?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-3" hidden>Our team reaches out with the event details and next steps so you can plan your activation.</p></div><div><button type="button" aria-expanded="false" aria-controls="ans-4"><span>Can I get more than a booth?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-4" hidden>Yes. Ask us about sponsorship: a bigger activation space, dedicated Instagram content and, at Platinum and Title, the full attendee list. Email HG@wowlakenona.com or call (321) 487-9090.</p></div><div><button type="button" aria-expanded="false" aria-controls="ans-5"><span>Do you accept every brand?</span><svg class="pl" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><p class="ans" id="ans-5" hidden>No. Every vendor and sponsor is reviewed. We turn away brands that make claims they can&#x27;t back up, hide risks or push gimmicks.</p></div></div>
   </section>
   <section class="wrap sec" aria-labelledby="close-title">
     <div class="block close" style="background:var(--mag)">
@@ -765,6 +846,17 @@ img{max-width:100%}
 
   $$('.qa button').forEach(function(b){var p=document.getElementById(b.getAttribute('aria-controls'));
     b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',o?'false':'true');p.hidden=o;if(!o)p.classList.add('pop')})});
+
+  $$('[data-calc]').forEach(function(c){
+    function v(k){var n=parseFloat(c.querySelector('[data-k="'+k+'"]').value);return isFinite(n)&&n>0?n:0}
+    function m(n){return '$'+Math.round(n).toLocaleString('en-US')}
+    function o(k,t){var n=c.querySelector('[data-o="'+k+'"]');if(n)n.textContent=t}
+    function run(){var mo=v('mo'),life=v('life'),cust=v('cust'),price=v('price'),ltv=mo*life,rev=ltv*cust;
+      o('price',m(price));o('cust',String(cust));o('ltv',m(ltv));o('rev',m(rev));
+      o('pct',"That's only "+(cust/600*100).toFixed(1).replace(/\.0$/,'')+'% of 600 expected guests');
+      o('mult',price?(rev/price).toFixed(1).replace(/\.0$/,'')+'x your investment':'');}
+    $$('input,select',c).forEach(function(i){i.addEventListener('input',run);i.addEventListener('change',run)});run();
+  });
 
   var bar=$('#buybar'),hero=$('.phero'),pk=$('#packages');
   if(bar&&hero&&pk&&'IntersectionObserver' in window){
