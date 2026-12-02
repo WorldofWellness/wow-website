@@ -428,6 +428,22 @@ img{max-width:100%}
 .no-details [data-nodetails]{display:inline}
 .no-details .tk-facts{grid-template-columns:minmax(0,1fr)}
 .no-details .buybar .btn{flex:1;justify-content:center}
+/* sponsor wall: driven by event.json sponsors */
+.spons{margin-top:40px;display:flex;flex-direction:column;gap:36px}
+.sp-h{margin:0 0 14px;font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--heat)}
+.sp-feat .sp-h{color:var(--mag)}
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:12px}
+.sp-feat .sp-grid{grid-template-columns:repeat(auto-fill,minmax(168px,1fr))}
+.sp-tile{display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px 12px 14px;border-radius:24px;background:var(--ink-2);box-shadow:inset 0 0 0 1px var(--ink-3);color:var(--white);text-decoration:none;text-align:center;transition:transform .2s ease,box-shadow .2s ease}
+a.sp-tile:hover,a.sp-tile:focus-visible{transform:translateY(-4px);box-shadow:inset 0 0 0 2px var(--heat)}
+a.sp-tile:focus-visible{outline:none}
+.sp-logo{display:block;width:100%;max-width:120px;aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--white)}
+.sp-feat .sp-logo{max-width:150px}
+.sp-logo img{display:block;width:100%;height:100%;object-fit:cover}
+.sp-text{display:flex;align-items:center;justify-content:center;padding:10px;background:var(--ink-3)}
+.sp-text span{font-family:var(--display);text-transform:uppercase;font-size:clamp(17px,1.6vw,22px);line-height:1;color:var(--white);word-break:break-word}
+.sp-name{font-weight:700;font-size:14px;line-height:1.3}
+@media (max-width:600px){.sp-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.sp-feat .sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sp-tile{padding:10px 8px;border-radius:18px;gap:8px}.sp-logo{border-radius:14px}.sp-name{font-size:12.5px}.sp-text span{font-size:15px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.step{opacity:1}}
 </style>
 <style>
@@ -648,8 +664,7 @@ img{max-width:100%}
       <p class="lede rv d1">Free demos and samples from the names shaping how Central Florida trains and recovers.</p>
     </div>
     <div class="wrap">
-      <div class="logos" data-if="brandsThisEvent" hidden><p class="logos-h">Brands at <span data-ev="month"></span>'s WOW</p><div class="logo-grid" data-logos="brandsThisEvent"></div></div>
-      <div class="logos" data-if="brandsPast" hidden><p class="logos-h">Brands that have activated at WOW</p><div class="logo-grid" data-logos="brandsPast"></div></div>
+      <div class="spons" data-sponsors aria-label="Sponsors and partners"></div>
     </div>
   </section>
 
@@ -774,6 +789,10 @@ img{max-width:100%}
       <div class="blk rv d1" style="background:var(--mag)"><span><span data-ev="lastEventGuests"></span> guests at our last event</span></div>
       <div class="blk rv d2" style="background:var(--volt)"><span><span data-ev="brands"></span> brands on the lawn every event</span></div>
     </div>
+  </section>
+  <section class="wrap sec" aria-labelledby="sp-lineup-title" data-if-sponsors>
+    <h2 id="sp-lineup-title" class="cap h2 rv">Who you'll be next to</h2>
+    <div class="spons" data-sponsors></div>
   </section>
   <section class="wrap sec" aria-labelledby="prod-title">
     <h2 id="prod-title" class="cap h2 rv">What a WOW activation produces</h2>
@@ -1274,12 +1293,35 @@ img{max-width:100%}
   function splitWords(n){var nodes=Array.prototype.slice.call(n.childNodes),i=0;n.textContent='';
     nodes.forEach(function(c){(c.textContent||'').trim().split(/\s+/).forEach(function(w){if(!w)return;var s=el('span',{class:'w'},w);s.style.setProperty('--i',i++);n.appendChild(s);n.appendChild(document.createTextNode(' '))})})}
   var SHOW=true;
+  function buildSponsors(G){
+    var has=G.some(function(g){return (g.items||[]).length});
+    $$('[data-if-sponsors]').forEach(function(n){n.hidden=!has});
+    $$('[data-sponsors]').forEach(function(box){
+      box.textContent='';box.hidden=!has;
+      G.forEach(function(g){
+        if(!(g.items||[]).length)return;
+        var grp=el('div',{class:'sp-group'+(g.featured?' sp-feat':'')});
+        grp.appendChild(el('p',{class:'sp-h'},g.title));
+        var grid=el('div',{class:'sp-grid'});
+        g.items.forEach(function(it){
+          var t=el(it.url?'a':'div',{class:'sp-tile'});
+          if(it.url){t.href=it.url;t.target='_blank';t.rel='noopener sponsored';t.setAttribute('aria-label',it.name+' (opens their site)')}
+          var lg=el('span',{class:'sp-logo'});
+          if(it.logo){lg.appendChild(el('img',{src:it.logo,alt:it.name+' logo',loading:'lazy',width:'150',height:'150'}))}
+          else{lg.classList.add('sp-text');lg.appendChild(el('span',{},it.name))}
+          t.appendChild(lg);t.appendChild(el('span',{class:'sp-name'},it.name));
+          grid.appendChild(t);
+        });
+        grp.appendChild(grid);box.appendChild(grp);
+      });
+    });
+  }
   function applyEvent(e){
     SHOW=e.showEventDetails!==false;document.documentElement.classList.toggle('no-details',!SHOW);
     var T=tokens(e);
     $$('[data-ev]').forEach(function(n){var v=T[n.getAttribute('data-ev')];n.textContent=v==null?'':v});
     $$('[data-if]').forEach(function(n){var v=T[n.getAttribute('data-if')];n.hidden=!(Array.isArray(v)?v.length:v)});
-    $$('[data-logos]').forEach(function(g){g.textContent='';(T[g.getAttribute('data-logos')]||[]).forEach(function(b){g.appendChild(el('img',{src:b.logo,alt:b.name,loading:'lazy'}))})});
+    buildSponsors(e.sponsors||[]);
     var ig=e.links&&e.links.instagram;$$('[data-href="instagram"]').forEach(function(a){if(ig){a.href=ig;a.hidden=false}});
     if(ig){var hd=ig.replace(/\/+$/,'').split('/').pop();$$('[data-ig-handle]').forEach(function(n){n.textContent='@'+hd})}
     var desc='Unlimited sauna and cold plunge, '+T.brands+' wellness brands, expert-led classes, fitness challenges and a live DJ. One afternoon, one ticket.'+(SHOW?' Next event: '+T.dateLong+', '+T.venue+'.':'');

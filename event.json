@@ -21,9 +21,297 @@
   "classes": ["Pilates", "dance cardio", "spin", "mat"],
   "headlinerClass": null,
 
-  "brandsThisEvent": [],
-  "brandsPast": [],
-  "_brandsNote": "Logos only with permission. Each entry: { \"name\": \"Brand\", \"logo\": \"img/logos/brand.png\" }",
+  "sponsorsTitle": "Sponsors and partners",
+  "_sponsorsNote": "Shown on the Event and Sponsors pages, in this order. Each item: name, optional logo (img/sponsors/...), optional url (their website, or Instagram if no site). Set sponsors to [] to hide the section.",
+  "sponsors": [
+    {
+      "title": "Title sponsors",
+      "featured": true,
+      "items": [
+        {
+          "name": "Upgrade Labs Lake Nona",
+          "logo": "img/sponsors/upgradelabslakenona.jpg",
+          "url": "https://upgradelabs.com/lake-nona-orlando/"
+        },
+        {
+          "name": "Lake Nona Wave Hotel",
+          "logo": "img/sponsors/lakenonawavehotel.jpg",
+          "url": "https://www.lakenonawavehotel.com/"
+        },
+        {
+          "name": "Lake Nona Performance Club",
+          "logo": "img/sponsors/lnperformanceclub.jpg",
+          "url": "https://linktr.ee/LNPerformanceClub"
+        },
+        {
+          "name": "Lake Nona (Tavistock)",
+          "logo": "img/sponsors/learnlakenona.jpg",
+          "url": "https://www.lakenona.com/"
+        },
+        {
+          "name": "Florida Fashion Shows",
+          "logo": "img/sponsors/floridafashionshows.jpg",
+          "url": "https://www.instagram.com/floridafashionshows/"
+        },
+        {
+          "name": "ICON Park",
+          "logo": "img/sponsors/iconparkorlando.jpg",
+          "url": "https://iconparkorlando.com/"
+        },
+        {
+          "name": "The Loop Orlando",
+          "logo": "img/sponsors/theloop-orlando.jpg",
+          "url": "https://theloopentertainment.com/"
+        },
+        {
+          "name": "Onfia Studio",
+          "logo": "img/sponsors/onfiastudio.jpg",
+          "url": "https://www.instagram.com/onfiastudio/"
+        },
+        {
+          "name": "Momentum Orlando",
+          "logo": "img/sponsors/momentum-orlando.jpg",
+          "url": "https://www.instagram.com/momentum.orlando/"
+        },
+        {
+          "name": "Beep",
+          "logo": "img/sponsors/beepavsolutions.jpg",
+          "url": "https://www.ridebeep.com/"
+        }
+      ]
+    },
+    {
+      "title": "Fitness and class partners",
+      "items": [
+        {
+          "name": "HILI Fitness",
+          "logo": "img/sponsors/hili-fitness.jpg",
+          "url": "https://www.instagram.com/hili.fitness/"
+        },
+        {
+          "name": "Conscious Nona",
+          "logo": "img/sponsors/consciousnona.jpg",
+          "url": "https://www.instagram.com/consciousnona/"
+        },
+        {
+          "name": "Dynasty Run Club",
+          "logo": "img/sponsors/dnstyrunclub.jpg",
+          "url": "https://www.instagram.com/dnstyrunclub/"
+        },
+        {
+          "name": "Baseck Training"
+        },
+        {
+          "name": "Hipoflow Club",
+          "logo": "img/sponsors/hipoflowclub.jpg",
+          "url": "https://www.instagram.com/hipoflowclub/"
+        }
+      ]
+    },
+    {
+      "title": "Health and recovery",
+      "items": [
+        {
+          "name": "Sleep Solution Centers",
+          "logo": "img/sponsors/sleepsolutioncenters.jpg",
+          "url": "https://linktr.ee/sleepsolutioncenters25"
+        },
+        {
+          "name": "Serotonin Lake Nona",
+          "logo": "img/sponsors/serotoninlakenonafl.jpg",
+          "url": "https://serotonincenters.com/"
+        },
+        {
+          "name": "Fountain Life",
+          "logo": "img/sponsors/fountainlife.jpg",
+          "url": "https://www.fountainlife.com/"
+        },
+        {
+          "name": "Dr. Jesse Kader",
+          "logo": "img/sponsors/drjessekader.jpg",
+          "url": "https://www.instagram.com/drjessekader/"
+        },
+        {
+          "name": "Mobile IV Nurses",
+          "logo": "img/sponsors/mobileivnurses.jpg",
+          "url": "https://mobileivnurses.com/"
+        },
+        {
+          "name": "SOLV Vitality",
+          "logo": "img/sponsors/solv-vitality.jpg",
+          "url": "https://www.solvvitality.com/"
+        },
+        {
+          "name": "Connection Chiropractic"
+        },
+        {
+          "name": "Anderson Longevity Clinic",
+          "logo": "img/sponsors/andersonlongevityclinic.jpg",
+          "url": "https://andersonlongevityclinic.com/"
+        },
+        {
+          "name": "Miss Caerus Wellness",
+          "logo": "img/sponsors/misscaerus-wellness.jpg",
+          "url": "https://www.instagram.com/misscaerus_wellness/"
+        },
+        {
+          "name": "Recharge IV Therapy",
+          "logo": "img/sponsors/rechargeivtherapy.jpg",
+          "url": "https://rechargeivtherapyfl.com/"
+        },
+        {
+          "name": "The Super Patch Company",
+          "logo": "img/sponsors/superpatchco.jpg",
+          "url": "https://www.instagram.com/superpatchco/"
+        },
+        {
+          "name": "Radiance Orlando",
+          "logo": "img/sponsors/radianceorlando.jpg",
+          "url": "https://www.instagram.com/radianceorlando/"
+        }
+      ]
+    },
+    {
+      "title": "Media",
+      "items": [
+        {
+          "name": "Light Society",
+          "logo": "img/sponsors/lightsociety-cs.jpg",
+          "url": "http://www.lightsocietycreativestudio.com/"
+        },
+        {
+          "name": "Lake Nona Social",
+          "logo": "img/sponsors/lakenonasocial.jpg",
+          "url": "https://www.instagram.com/lakenonasocial/"
+        },
+        {
+          "name": "Baeyourself",
+          "logo": "img/sponsors/baeyourself-social.jpg",
+          "url": "https://baeyourself.com/"
+        }
+      ]
+    },
+    {
+      "title": "Food",
+      "items": [
+        {
+          "name": "JJ's Fresh",
+          "logo": "img/sponsors/jjsfresh.jpg",
+          "url": "https://jjsfresh.com/"
+        },
+        {
+          "name": "One Coffee",
+          "logo": "img/sponsors/onecoffeeorlando.jpg",
+          "url": "https://www.instagram.com/onecoffeeorlando/"
+        },
+        {
+          "name": "Artilux Sourdough"
+        },
+        {
+          "name": "Ocean Harvest"
+        },
+        {
+          "name": "Earthy Picks",
+          "logo": "img/sponsors/earthypicks.jpg",
+          "url": "https://earthypicks.com/"
+        },
+        {
+          "name": "Waters of Olympus",
+          "logo": "img/sponsors/watersofolympus.jpg",
+          "url": "http://watersofolympus.com/"
+        },
+        {
+          "name": "VitaBlend",
+          "logo": "img/sponsors/vitablend-usa.jpg",
+          "url": "http://vitablendofficial.com/"
+        }
+      ]
+    },
+    {
+      "title": "Supplements and drinks",
+      "items": [
+        {
+          "name": "VitalBody",
+          "logo": "img/sponsors/yourvitalbody.jpg",
+          "url": "https://www.vitalbody.com/"
+        },
+        {
+          "name": "LMNT",
+          "logo": "img/sponsors/drinklmnt.jpg",
+          "url": "https://drinklmnt.com/"
+        },
+        {
+          "name": "Monster Energy",
+          "logo": "img/sponsors/monsterenergy.jpg",
+          "url": "https://www.monsterenergy.com/"
+        },
+        {
+          "name": "Herbalist Farm",
+          "logo": "img/sponsors/herbalistfarm.jpg",
+          "url": "https://herbalistfarm.com/"
+        },
+        {
+          "name": "Cyclone"
+        },
+        {
+          "name": "Sana Wellness Organic Juice"
+        }
+      ]
+    },
+    {
+      "title": "Fitness equipment",
+      "items": [
+        {
+          "name": "Chilly Goat"
+        },
+        {
+          "name": "OxeFit",
+          "logo": "img/sponsors/oxefit.jpg",
+          "url": "https://www.oxefit.com/"
+        },
+        {
+          "name": "Jawzrsize",
+          "logo": "img/sponsors/jawzrsize.jpg",
+          "url": "https://jawzrsize.com/"
+        }
+      ]
+    },
+    {
+      "title": "Apparel and more",
+      "items": [
+        {
+          "name": "Foundation",
+          "logo": "img/sponsors/staceyervinjr.jpg",
+          "url": "https://www.instagram.com/staceyervinjr/"
+        },
+        {
+          "name": "Wheeze Control",
+          "logo": "img/sponsors/wheezecontrolapparel.jpg",
+          "url": "https://www.wheezecontrol.com/"
+        },
+        {
+          "name": "Lamborghini Orlando",
+          "logo": "img/sponsors/lamborghiniorlando.jpg",
+          "url": "https://www.lamborghiniorlando.com/"
+        },
+        {
+          "name": "Orlando Pirates",
+          "url": "https://www.instagram.com/mass.pirates/"
+        },
+        {
+          "name": "Summit Internet"
+        },
+        {
+          "name": "Naeloré",
+          "logo": "img/sponsors/naeloreofficial.jpg",
+          "url": "https://naelore.square.site/"
+        },
+        {
+          "name": "J29 Photobooth"
+        }
+      ]
+    }
+  ],
 
   "logistics": {
     "parking": null,
