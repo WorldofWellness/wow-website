@@ -437,13 +437,15 @@ img{max-width:100%}
 .sp-tile{display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px 12px 14px;border-radius:24px;background:var(--ink-2);box-shadow:inset 0 0 0 1px var(--ink-3);color:var(--white);text-decoration:none;text-align:center;transition:transform .2s ease,box-shadow .2s ease}
 a.sp-tile:hover,a.sp-tile:focus-visible{transform:translateY(-4px);box-shadow:inset 0 0 0 2px var(--heat)}
 a.sp-tile:focus-visible{outline:none}
-.sp-logo{display:block;width:100%;max-width:120px;aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--white)}
-.sp-feat .sp-logo{max-width:150px}
-.sp-logo img{display:block;width:100%;height:100%;object-fit:cover}
-.sp-text{display:flex;align-items:center;justify-content:center;padding:10px;background:var(--ink-3)}
-.sp-text span{font-family:var(--display);text-transform:uppercase;font-size:clamp(17px,1.6vw,22px);line-height:1;color:var(--white);word-break:break-word}
+.sp-logo{display:flex;align-items:center;justify-content:center;width:100%;max-width:132px;aspect-ratio:1;padding:12%}
+.sp-feat .sp-logo{max-width:160px}
+.sp-mark{display:block;width:100%;height:100%;background:var(--white);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;transition:background-color .2s ease}
+a.sp-tile:hover .sp-mark,a.sp-tile:focus-visible .sp-mark{background:var(--heat)}
+a.sp-tile:hover .sp-text span,a.sp-tile:focus-visible .sp-text span{color:var(--heat)}
+.sp-text{padding:8%}
+.sp-text span{font-family:var(--display);text-transform:uppercase;font-size:clamp(18px,1.7vw,24px);line-height:1;color:var(--white);text-align:center;text-wrap:balance;transition:color .2s ease}
 .sp-name{font-weight:700;font-size:14px;line-height:1.3}
-@media (max-width:600px){.sp-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.sp-feat .sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sp-tile{padding:10px 8px;border-radius:18px;gap:8px}.sp-logo{border-radius:14px}.sp-name{font-size:12.5px}.sp-text span{font-size:15px}}
+@media (max-width:600px){.sp-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.sp-feat .sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sp-tile{padding:10px 8px;border-radius:18px;gap:6px}.sp-name{font-size:12.5px}.sp-text span{font-size:15px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.step{opacity:1}}
 </style>
 <style>
@@ -1307,7 +1309,7 @@ a.sp-tile:focus-visible{outline:none}
           var t=el(it.url?'a':'div',{class:'sp-tile'});
           if(it.url){t.href=it.url;t.target='_blank';t.rel='noopener sponsored';t.setAttribute('aria-label',it.name+' (opens their site)')}
           var lg=el('span',{class:'sp-logo'});
-          if(it.logo){lg.appendChild(el('img',{src:it.logo,alt:it.name+' logo',loading:'lazy',width:'150',height:'150'}))}
+          if(it.logo){var mk=el('span',{class:'sp-mark',role:'img','aria-label':it.name+' logo'});mk.style.setProperty('--m','url("'+it.logo.replace(/["\\]/g,'')+'")');lg.appendChild(mk)}
           else{lg.classList.add('sp-text');lg.appendChild(el('span',{},it.name))}
           t.appendChild(lg);t.appendChild(el('span',{class:'sp-name'},it.name));
           grid.appendChild(t);
