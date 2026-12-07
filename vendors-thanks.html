@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Welcome to WOW, Vendor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,800&family=DM+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#F2F3F6; --surface:#FFFFFF; --ink:#0B0B0E; --ink-2:#2E3038; --muted:#6A6D78; --line:#DFE2E8;
+  --brand:linear-gradient(90deg,#FF01FD 0%,#FF19C5 13%,#FF3E6F 25%,#FF6E21 38%,#FF9C24 50%,#FFC923 62%,#FDFF32 74%,#7CFF98 87%,#02FFFD 100%);
+  --brand-text:#FF19C5;
+  --display:'Anton','Impact','Arial Narrow Bold',sans-serif;
+  --body:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'DM Mono',ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{background:var(--bg);color:var(--ink-2);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.page{max-width:760px;margin:0 auto;padding-block:clamp(32px,6vw,72px);display:grid;gap:24px}
+.logo{width:130px;aspect-ratio:1400/389;background:var(--brand);-webkit-mask:url(img/wow-black.png) center/contain no-repeat;mask:url(img/wow-black.png) center/contain no-repeat;justify-self:center}
+.card{background:var(--surface);border-radius:32px;padding:clamp(28px,5vw,56px);box-shadow:0 1px 2px rgba(16,18,27,.04),0 18px 40px -12px rgba(16,18,27,.18),0 50px 90px -40px rgba(16,18,27,.28);text-align:center;display:grid;gap:18px;justify-items:center;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:var(--brand-text)}
+.tick{width:72px;height:72px;border-radius:50%;background:var(--brand-text);display:grid;place-items:center;animation:pop .7s cubic-bezier(.2,.8,.2,1) both}
+.tick svg{width:34px;height:34px;color:#fff}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:400;text-transform:uppercase;color:var(--ink);font-size:clamp(46px,8vw,88px);line-height:.98;margin:0;text-wrap:balance}
+h1 span{background:var(--brand-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:clamp(17px,1.6vw,19px);max-width:48ch;margin:0}
+.date{display:inline-flex;gap:10px;align-items:center;font-weight:800;color:var(--ink);background:var(--bg);border-radius:999px;padding:10px 18px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{background:var(--surface);border-radius:20px;padding:20px 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;box-shadow:inset 0 0 0 1px var(--line)}
+.steps b{font-family:var(--display);font-weight:400;font-size:22px;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:var(--ink);background:var(--c)}
+.steps h2{margin:0;font-size:18px;color:var(--ink);font-weight:800}
+.steps p{margin:2px 0 0;font-size:15.5px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:16px;text-decoration:none;border-radius:999px;padding:16px 24px;transition:transform .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #007C86;outline-offset:3px}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.contact{text-align:center;font-size:15px;color:var(--muted)}
+.contact a{color:var(--ink);font-weight:700;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="page">
+  <a class="logo" href="vendors" aria-label="WOW World of Wellness"></a>
+  <section class="card">
+    <div class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
+    <p class="eyebrow">Payment received</p>
+    <h1>You're in. <span>Welcome to WOW.</span></h1>
+    <p class="lede">Your vendor spot is locked in. Square is emailing your receipt now, and our team will reach out personally with your setup details for January 16.</p>
+    <p class="date">Saturday, January 16 · 12 to 4 PM · Full Sail University</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=WOW%20World%20of%20Wellness%20(Vendor)&amp;dates=20270116T170000Z/20270116T210000Z&amp;details=Vendor%20at%20WOW%20World%20of%20Wellness.%20Questions%3A%20HG%40wowlakenona.com%20or%20(321)%20487-9090&amp;location=Full%20Sail%20University%2C%20Winter%20Park%2C%20FL" target="_blank" rel="noopener">Add to Google Calendar</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/worldofwellnessln/" target="_blank" rel="noopener">Follow @worldofwellnessln</a>
+    </div>
+  </section>
+  <ol class="steps">
+    <li style="--c:#FFC923"><b>1</b><div><h2>We reach out</h2><p>Expect a message from Mike, Graham or Duncan with your setup time, zone location and event details.</p></div></li>
+    <li style="--c:#02FFFD"><b>2</b><div><h2>Plan your 10x10 zone</h2><p>Think samples, demos and an offer guests can say yes to on the spot. People at WOW come to try things.</p></div></li>
+    <li style="--c:#FF19C5"><b>3</b><div><h2>Send us your logo</h2><p>So we can add your brand to the event ticketing website and your social media mention.</p></div></li>
+  </ol>
+  <p class="contact">Questions in the meantime? <a href="mailto:HG@wowlakenona.com?subject=WOW%20vendor%20next%20steps">HG@wowlakenona.com</a> · <a href="tel:+13214879090">(321) 487-9090</a></p>
+</main>
+</body>
+</html>
