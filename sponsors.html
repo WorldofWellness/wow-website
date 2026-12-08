@@ -586,6 +586,111 @@ p{margin:0}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* ---- vendor page ---- */
+.sec{padding-block:clamp(60px,7.5vw,104px)}
+.hero-v{padding-top:clamp(20px,3vw,44px);padding-bottom:clamp(28px,3.5vw,56px)}
+.hero-v .hero-grid{align-items:start}
+.hero-v h1{font-size:clamp(44px,5.6vw,84px);margin-top:14px}
+.hero-v .sub{margin-top:18px}
+.hero-v .cta-row{margin-top:22px}
+.hero-v .trust{margin-top:14px}
+.chip-c{right:-1%;top:47%}
+.chip-c b{color:var(--mag-ink)}
+@media (max-width:600px){.chip-c{display:none}}
+@media (max-width:900px){.hero-v .hero-grid{gap:0}.hero-v .hero-grid>div:first-child{display:contents}.hero-v .eyebrow{order:1}.hero-v h1{order:2}.hero-v .stage{order:3;margin:48px 0 8px}.hero-v .sub{order:4}.hero-v .cta-row{order:5}.hero-v .trust{order:6}.trust i{display:none}.trust{gap:6px 14px}}
+.trust{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:14px;font-weight:600;color:var(--muted);margin:0}
+.trust .ico{width:16px;height:16px}
+.trust i{width:4px;height:4px;border-radius:50%;background:var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border-radius:999px;padding:9px 15px;font-size:14px;font-weight:700;color:var(--ink);box-shadow:var(--shadow)}
+.tags span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.strip .pf{grid-column:auto;aspect-ratio:4/5}
+@media (max-width:700px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pull{margin:0;font-size:clamp(18px,1.7vw,22px);font-weight:700;color:var(--ink);border-left:3px solid var(--orange);padding-left:16px;max-width:60ch}
+.history-line{margin:16px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;background:var(--surface);border-radius:var(--r-md);box-shadow:var(--shadow);padding:18px 24px;font-size:15px}
+.history-line b{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.history-line em{font-style:normal;font-family:var(--display);font-size:24px;color:var(--ink);margin-left:6px;vertical-align:-2px}
+.history-line .up{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--lime-ink)}
+.history-line .up .ico{width:18px;height:18px}
+@media (max-width:700px){.history-line .up{margin-left:0}}
+.offer-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:16px;align-items:stretch}
+@media (max-width:900px){.offer-grid{grid-template-columns:minmax(0,1fr)}}
+.offer-grid .pk{scroll-margin-top:110px}
+.offer-grid .pk-price{font-size:clamp(64px,6vw,88px)}
+.offer-grid .pk-list li{font-size:16px}
+.offer-grid .pk-list b{color:var(--ink)}
+.math{border-radius:var(--r-lg);display:grid;gap:14px;align-content:start}
+.math h3{color:#fff;font-size:clamp(30px,3vw,42px);margin:0}
+.math .calc{grid-template-columns:minmax(0,1fr);margin-top:6px;gap:14px}
+.math .calc-in label{min-width:0}
+.math .calc-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media (max-width:560px){.math .calc-in{grid-template-columns:minmax(0,1fr)}}
+.math .fine{margin:0}
+.offer-grid .pk-res{margin-top:10px}
+.upsell{margin-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;background:var(--surface);border-radius:var(--r-md);box-shadow:inset 0 0 0 1.5px var(--line);padding:18px 24px;text-decoration:none;color:var(--ink-2);font-size:15.5px;transition:box-shadow .3s}
+.upsell:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.upsell b{color:var(--ink)}
+.upsell em{font-style:normal;font-weight:800;color:var(--ink);white-space:nowrap}
+.cd-mini{display:grid;gap:10px;justify-items:center}
+.cd-mini p{margin:0;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.qa-tight{margin-top:8px}
+
+/* ---- sponsor page, condensed ---- */
+.hero-v .chip-b b,.hero-v .chip-c b{font-size:clamp(22px,2.2vw,30px)}
+.duo{margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:22px}
+.duo>div{background:var(--bg);border-radius:var(--r-md);padding:16px 20px;display:grid;gap:6px}
+.duo-k{margin:0;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.duo>div p:last-child{margin:0;font-weight:700;color:var(--ink);display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.duo i{width:5px;height:5px;border-radius:50%;background:var(--orange)}
+.duo-m{grid-column:1/-1;margin:4px 0 0;text-align:center;font-family:var(--display);text-transform:uppercase;font-size:clamp(22px,2.4vw,32px);color:var(--ink);line-height:1.05}
+@media (max-width:700px){.duo{grid-template-columns:minmax(0,1fr)}}
+.bda{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.bda{grid-template-columns:minmax(0,1fr)}}
+.bda-c{background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:26px 28px;display:grid;gap:14px;align-content:start;position:relative;overflow:hidden}
+.bda-c::before{content:"";position:absolute;left:28px;right:28px;top:0;height:5px;border-radius:0 0 6px 6px;background:var(--c)}
+.bda-k{margin:0;display:flex;justify-content:space-between;align-items:baseline;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:6px}
+.bda-k span{font-family:var(--display);font-size:34px;letter-spacing:0;color:var(--ink);line-height:1}
+.bda-c h3{margin:0;font-family:var(--body);text-transform:none;font-weight:800;font-size:18px;line-height:1.35;color:var(--ink)}
+.bda-c ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.bda-c li{display:flex;gap:10px;font-size:15px;line-height:1.45}
+.bda-c li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c);flex:none;margin-top:8px}
+.sup{margin-top:16px;background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:24px 26px;display:grid;gap:16px}
+.sup-h{margin:0;font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.sup-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.sup-row{grid-template-columns:minmax(0,1fr)}}
+.sup-row>div{background:var(--bg);border-radius:var(--r-md);padding:18px 20px;display:grid;gap:4px;align-content:start}
+.sup-row .ico{width:26px;height:26px;color:var(--ink);margin-bottom:6px}
+.sup-row b{color:var(--ink);font-size:16px}
+.sup-row span{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.sup-row p{margin:6px 0 0;font-size:14.5px}
+.math-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 32px;align-items:end}
+.math-head .lede{margin:0}
+@media (max-width:800px){.math-head{grid-template-columns:minmax(0,1fr)}}
+.math .calc{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)!important;margin-top:20px}
+@media (max-width:800px){.math .calc{grid-template-columns:minmax(0,1fr)!important}}
+.math .calc-in{grid-template-columns:minmax(0,1fr)!important;align-content:start}
+.quick{display:flex;flex-wrap:wrap;gap:8px}
+.quick button{font:inherit;font-size:14px;font-weight:700;color:#fff;background:var(--night-2);border:0;box-shadow:inset 0 0 0 1px var(--night-line);border-radius:999px;padding:9px 16px;cursor:pointer}
+.quick button:hover{box-shadow:inset 0 0 0 1px #fff}
+.quick button.on{background:#fff;color:var(--ink)}
+.quick button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.vt{display:grid;gap:10px}
+.vt-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,.8fr);align-items:center;gap:12px;background:var(--night-2);border-radius:var(--r-md);padding:14px 20px;box-shadow:inset 0 0 0 1px var(--night-line)}
+.vt-l{display:flex;align-items:center;gap:10px;font-weight:700;color:#fff}
+.vt-l i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.vt-l small{font-weight:600;color:#9EA2AD;font-size:14px}
+.vt-row b{font-family:var(--display);font-weight:400;font-size:clamp(30px,3vw,40px);line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.vt-row b small{font-family:var(--body);font-size:14px;color:#9EA2AD;font-weight:600}
+.vt-s{text-align:right;font-size:13.5px;color:#A9ACB6}
+@media (max-width:560px){.vt-row{grid-template-columns:minmax(0,1fr) auto}.vt-s{grid-column:1/-1;text-align:left}}
+.avail-in{width:100%;max-width:980px;text-align:left}
+.avail-in .av{box-shadow:none;background:var(--bg)}
+#packages .pk-grid{margin-top:clamp(28px,4vw,44px)}
+#packages{padding-top:clamp(24px,4vw,56px)}
+@media (max-width:900px){.hero-v .promise-chip{order:6;margin-top:18px}}
+@media (max-width:560px){.vt-l{flex-wrap:wrap;gap:2px 10px}.vt-l small{flex-basis:100%;padding-left:20px}.avail-in .av b small{display:block;margin-top:4px}.direct>div{flex-wrap:nowrap}.direct a{font-size:15px;min-width:0;overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
@@ -597,17 +702,14 @@ p{margin:0}
     <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 16v-5M11 16V8M16 16v-9"/><path d="M5 9l5-4 4 3 5-4"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></symbol>
     <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
     <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
     <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.9.3 5 2.7 5 5.8"/></symbol>
-    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
     <symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></symbol>
     <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
     <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8 7h8M8 11h6"/></symbol>
     <symbol id="i-report" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 17v-3M12 17v-6M15 17v-4"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
-    <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
   </defs>
 </svg>
@@ -619,7 +721,7 @@ p{margin:0}
     <a class="logo" href="#hero" aria-label="WOW World of Wellness"></a>
     <ol class="steps" aria-label="Your path">
       <li><a href="#system" data-step="system"><b>1</b>The system</a></li>
-      <li><a href="#opportunity" data-step="opportunity"><b>2</b>The opportunity</a></li>
+      <li><a href="#room" data-step="room"><b>2</b>The room</a></li>
       <li><a href="#value" data-step="value"><b>3</b>The value</a></li>
       <li><a href="#packages" data-step="packages"><b>4</b>Your level</a></li>
       <li><a href="#promise" data-step="promise"><b>5</b>The promise</a></li>
@@ -629,16 +731,16 @@ p{margin:0}
 </header>
 
 <main>
-<!-- 01 THE BIG PROMISE -->
-<section class="wrap hero" id="hero" aria-labelledby="h1">
+<!-- 01 HOOK -->
+<section class="wrap hero hero-v" id="hero" aria-labelledby="h1">
   <div class="hero-grid">
     <div>
       <p class="eyebrow in">Sat, January 16 · 12 to 4 PM · Full Sail University</p>
       <h1 id="h1" class="words"><span class="ln">Get seen.</span><span class="ln">Get engaged.</span><span class="ln grad">Get business.</span></h1>
-      <p class="sub in d2">WOW is a premium experiential marketing partner connecting incredible brands with incredible people. Put your brand in front of <b>650+ guests</b> at the movie studio backlot at Full Sail University, plus a <b>3.5M combined following</b> with our partners.</p>
+      <p class="sub in d2">WOW puts your brand face to face with <b>650+ guests</b> who already invest in how they feel, train and live, on the movie studio backlot at Full Sail University.</p>
       <div class="cta-row in d3">
         <a class="btn btn-primary btn-xl" href="#packages">Become a WOW partner <span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost btn-xl" href="#finder">Find my level</a>
+        <a class="btn btn-ghost btn-xl" href="#value">How it works</a>
       </div>
       <a class="promise-chip in d4" href="#promise"><i><svg class="ico"><use href="#i-shield"/></svg></i><em>Backed by the WOW Partnership Promise™ <span>· 400+ attendance guarantee</span></em></a>
     </div>
@@ -647,340 +749,169 @@ p{margin:0}
         <div class="card3d c-back"><img src="img/lp/p123.webp" alt="" decoding="async"></div>
         <div class="card3d c-main"><img src="img/lp/p64.webp" alt="" decoding="async" fetchpriority="high"></div>
         <div class="card3d c-front"><img src="img/lp/p86.webp" alt="" decoding="async"></div>
-        <div class="chip chip-b"><b>3.5M</b><span>combined following with partners</span></div>
-        <div class="chip chip-a"><b>650</b><span>guests at our last event</span></div>
+        <div class="chip chip-b"><b>Pays for itself</b><span>a sponsorship path for every goal</span></div>
+        <div class="chip chip-c"><b>Higher income</b><span>professionals, owners &amp; physicians</span></div>
+        <div class="chip chip-a"><b>650+</b><span>guests expected January 16</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 02 SOCIAL PROOF -->
+<!-- 02 PROOF -->
 <div class="wrap">
   <div class="proofbar rv">
     <div><b data-count="1800" data-suffix="+">1,800+</b><span>guests across our first 3 events</span></div>
-    <div><b data-count="650">650</b><span>at the last one</span></div>
-    <div><b data-count="30" data-suffix="+">30+</b><span>brands at WOW</span></div>
+    <div><b data-count="650" data-suffix="+">650+</b><span>expected on January 16</span></div>
+    <div><b data-count="30" data-suffix="+">30+</b><span>brands on site every event</span></div>
     <div><b data-count="150">150</b><span>average waitlist per event</span></div>
   </div>
 </div>
 
-<section aria-labelledby="past-title" style="padding-top:clamp(48px,6vw,80px)">
+<section aria-labelledby="past-title" style="padding-top:clamp(40px,5vw,64px)">
   <p class="logos-h" id="past-title">Brands that have partnered with WOW</p>
   <div class="marq-wrap" style="margin-top:8px"><div class="marq" id="brands"></div></div>
 </section>
 
-<section class="wrap sec" id="audience" aria-labelledby="reach-title" style="padding-top:clamp(56px,7vw,96px)">
+<!-- 03 THE SYSTEM -->
+<section class="wrap sec" id="system" aria-labelledby="sys-title">
   <div class="sec-head">
-    <div><p class="eyebrow">Proven audience</p><h2 id="reach-title" class="h2 rv">Who will see your brand</h2></div>
-    <p class="lede rv">Your brand reaches people at the event and well beyond it: across our social channels, our partners' audiences and our own email and SMS lists.</p>
+    <div><p class="eyebrow">01 · Not an expo</p><h2 id="sys-title" class="h2 rv">The WOW Sponsorship System<span class="tm">™</span></h2></div>
+    <p class="lede rv">Sauna, cold plunge, biohacking, group fitness, recovery tech, food and a live DJ, all in one high energy afternoon. Guests come to participate, not browse, and people in motion are open to new brands.</p>
   </div>
-  <div class="reach">
+  <div class="strip" style="margin:0 0 16px">
+    <figure class="pf rv"><img decoding="async" loading="lazy" src="img/lp/p58.webp" alt="Guests training in front of the brand tents at WOW"><figcaption>Group training</figcaption></figure>
+    <figure class="pf rv"><img decoding="async" loading="lazy" src="img/lp/p106.webp" alt="Guests at an apparel booth"><figcaption>Apparel booth</figcaption></figure>
+    <figure class="pf rv"><img decoding="async" loading="lazy" src="img/lp/p20.webp" alt="Two guests with a brand's drinks"><figcaption>Sampling</figcaption></figure>
+    <figure class="pf rv"><img decoding="async" loading="lazy" src="img/lp/p141.webp" alt="Rows of riders in a spin class"><figcaption>Spin class</figcaption></figure>
+  </div>
+  <div class="pillars">
+    <article class="pillar rv tilt" style="--c:var(--mag)">
+      <div class="k"><span>Pillar 01</span><svg class="ico"><use href="#i-eye"/></svg></div>
+      <h3>Get seen.</h3>
+      <p class="sub">Brand awareness</p>
+      <p>Your brand on the flyer, our ticketing site, Instagram and email while tickets sell, then front and center on event day.</p>
+    </article>
+    <article class="pillar rv tilt" style="--c:var(--orange)">
+      <div class="k"><span>Pillar 02</span><svg class="ico"><use href="#i-spark"/></svg></div>
+      <h3>Get engaged.</h3>
+      <p class="sub">Experiential marketing</p>
+      <p>Activations, demos, sampling and real conversations. Guests experience your brand instead of scrolling past it.</p>
+    </article>
+    <article class="pillar rv tilt" style="--c:var(--cyan)">
+      <div class="k"><span>Pillar 03</span><svg class="ico"><use href="#i-chart"/></svg></div>
+      <h3>Get business.</h3>
+      <p class="sub">Customer acquisition</p>
+      <p>Lead capture, compelling offers and post-event follow-up, with a report that shows what your partnership delivered.</p>
+    </article>
+  </div>
+  <div class="duo rv">
+    <div><p class="duo-k">WOW brings</p><p>The audience <i></i> The environment <i></i> The opportunity</p></div>
+    <div><p class="duo-k">You bring</p><p>An incredible team <i></i> A compelling activation <i></i> Sales and follow-up</p></div>
+    <p class="duo-m">We do our part. You do yours. Together, we make it happen.</p>
+  </div>
+</section>
+
+<!-- 04 THE ROOM -->
+<section class="wrap sec" id="room" aria-labelledby="room-title" style="padding-top:0">
+  <div class="sec-head">
+    <div><p class="eyebrow">Who will see your brand</p><h2 id="room-title" class="h2 rv">The room.</h2></div>
+    <p class="lede rv">Lake Nona and Central Florida's professionals, business owners, executives and physicians, at the event and across our partners' audiences well beyond it.</p>
+  </div>
+  <div class="avatar rv" style="margin-top:0">
+    <div class="avatar-h"><p>Who's in the room</p><span>Affluent, health-invested and ready to buy</span></div>
+    <div class="avatar-row">
+      <div class="ap" style="--c:var(--gold)"><small>Core age</small><b>25 to 45</b><span>Active, social and buying, in their peak earning and spending years.</span></div>
+      <div class="ap" style="--c:var(--mag)"><small>Women to men</small><b>60 / 40</b><div class="split" aria-hidden="true"><i style="width:60%"></i></div><span>Led by the women who make most household wellness decisions.</span></div>
+      <div class="ap" style="--c:var(--cyan)"><small>Income</small><b>Higher income</b><span>Lake Nona and Central Florida professionals, owners, executives and physicians.</span></div>
+      <div class="ap" style="--c:var(--orange)"><small>Already spend on</small><b>Wellness</b><span>Gym memberships, recovery, IV therapy, supplements and longevity care.</span></div>
+    </div>
+    <p class="pull">You're not convincing anyone to care about wellness. You're showing people who already buy why yours is the one to choose.</p>
+  </div>
+  <div class="reach" style="margin-top:16px">
     <div class="stat rv tilt" style="--c:var(--mag)"><p class="stat-k">Social reach</p><b data-count="3.5" data-dec="1" data-suffix="M">3.5M</b><span>Combined influencer following with partners</span></div>
     <div class="stat rv tilt" style="--c:var(--orange)"><p class="stat-k">Email</p><b data-count="70400">70,400</b><span>Email subscribers with partners</span></div>
     <div class="stat rv tilt" style="--c:var(--cyan)"><p class="stat-k">SMS</p><b data-count="35250">35,250</b><span>SMS subscribers with partners</span></div>
   </div>
-  <div class="avatar rv">
-    <div class="avatar-h"><p>Who's in the room</p><span>Affluent, health-invested and ready to buy</span></div>
-    <div class="avatar-row">
-      <div class="ap" style="--c:var(--gold)"><small>Core age</small><b>25 to 45</b><span>Peak earning and spending years, building health for the long run.</span></div>
-      <div class="ap" style="--c:var(--mag)"><small>Women to men</small><b>60 / 40</b><div class="split" aria-hidden="true"><i style="width:60%"></i></div><span>Led by the women who make most household wellness decisions.</span></div>
-      <div class="ap" style="--c:var(--cyan)"><small>Income</small><b>Higher income</b><span>Lake Nona and Central Florida professionals, business owners, executives and physicians.</span></div>
-      <div class="ap" style="--c:var(--orange)"><small>Spending</small><b>Already buying</b><span>Gym memberships, recovery, IV therapy, supplements and longevity care. They paid to spend a Saturday on wellness.</span></div>
-    </div>
-  </div>
-  <div class="history rv">
-    <div class="bar-h"><p>Verified event history</p><span class="trend"><svg class="ico" style="width:18px;height:18px;stroke-width:2.2"><use href="#i-chart"/></svg>Growing every event</span></div>
-    <div class="history-row">
-      <div class="hist"><span>WOW DNA Garage</span><b>565</b><small>attended</small></div>
-      <div class="hist"><span>WOW Wave Hotel Garden</span><b>625</b><small>attended</small></div>
-      <div class="hist"><span>WOW After Dark</span><b>650</b><small>attended</small></div>
-      <div class="hist hist-t"><span>Across our first 3 events</span><b>1,800+</b><small>guests</small></div>
-    </div>
-  </div>
-  <div class="proof">
-    <figure class="pf pf-a rv"><img decoding="async" loading="lazy" src="img/lp/p58.webp" alt="Guests training in front of the brand tents at WOW"><figcaption>Group training</figcaption></figure>
-    <figure class="pf pf-b rv"><img decoding="async" loading="lazy" src="img/lp/p123.webp" alt="A guest jumping into the cold plunge"><figcaption>Cold plunge</figcaption></figure>
-    <figure class="pf rv"><img decoding="async" loading="lazy" src="img/lp/p106.webp" alt="Guests at an apparel booth"><figcaption>Apparel booth</figcaption></figure>
-    <figure class="pf rv"><img decoding="async" loading="lazy" src="img/lp/p141.webp" alt="Rows of riders in a spin class"><figcaption>Spin class</figcaption></figure>
-    <figure class="pf rv"><img decoding="async" loading="lazy" src="img/lp/p86.webp" alt="The Waters of Olympus booth at WOW"><figcaption>Brand activation</figcaption></figure>
-    <figure class="pf rv"><img decoding="async" loading="lazy" src="img/lp/p101.webp" alt="Two guests smiling between workouts at WOW"><figcaption>Between workouts</figcaption></figure>
-    <figure class="pf rv"><img decoding="async" loading="lazy" src="img/lp/p163.webp" alt="A trampoline fitness challenge"><figcaption>Fitness challenge</figcaption></figure>
-    <figure class="pf rv"><img decoding="async" loading="lazy" src="img/lp/p20.webp" alt="Two guests with a brand's drinks"><figcaption>Sampling</figcaption></figure>
-  </div>
+  <p class="history-line rv"><b>Event history</b><span>DNA Garage <em>565</em></span><span>Wave Hotel Garden <em>625</em></span><span>WOW After Dark <em>650</em></span><span class="up"><svg class="ico"><use href="#i-chart"/></svg>Growing every event</span></p>
 </section>
 
-<!-- 03 THE PROBLEM -->
-<section class="wrap sec" aria-labelledby="pain-title" style="padding-top:0">
+<!-- 05 THE VALUE STACK -->
+<section class="wrap sec" id="value" aria-labelledby="vs-title" style="padding-top:0">
   <div class="sec-head">
-    <div><p class="eyebrow">The problem</p><h2 id="pain-title" class="h2 rv">Most sponsorships stop at a booth and a logo</h2></div>
-    <p class="lede rv">Businesses invest in booth space and logo exposure, then arrive without a clear plan to get noticed, engage the right people and follow up. WOW is built to close that gap.</p>
+    <div><p class="eyebrow">02 · The WOW Value Stack™</p><h2 id="vs-title" class="h2 rv">Before. During. After.</h2></div>
+    <p class="lede rv">Your brand works for you well beyond four hours on event day. Deliverables vary by level, and every card below shows exactly what yours includes.</p>
   </div>
-  <div class="pain">
-    <div class="pain-c rv tilt">
-      <p class="pain-old"><svg class="ico"><use href="#i-x"/></svg><s>A logo nobody remembers</s></p>
-      <p class="pain-new"><b>At WOW</b>Strategic placement plus social, email and content before, during and after the event.</p>
-    </div>
-    <div class="pain-c rv tilt">
-      <p class="pain-old"><svg class="ico"><use href="#i-x"/></svg><s>Impressions with no interaction</s></p>
-      <p class="pain-new"><b>At WOW</b>Guests try your product, talk to your team and experience your brand firsthand.</p>
-    </div>
-    <div class="pain-c rv tilt">
-      <p class="pain-old"><svg class="ico"><use href="#i-x"/></svg><s>No plan after the event</s></p>
-      <p class="pain-new"><b>At WOW</b>A playbook, a follow-up strategy and a performance report, so the opportunity keeps working.</p>
+  <div class="bda">
+    <article class="bda-c rv" style="--c:var(--silver)">
+      <p class="bda-k"><span>Before</span>Weeks out</p>
+      <h3>We put your brand in front of our audience while tickets sell.</h3>
+      <ul>
+        <li>Logo on the event flyer across Instagram, Facebook and email</li>
+        <li>Brand mention on the ticketing website</li>
+        <li>Instagram carousel and Stories</li>
+        <li>Sponsor Success Playbook™</li>
+        <li>Strategy Session to plan your activation</li>
+      </ul>
+    </article>
+    <article class="bda-c rv" style="--c:var(--gold)">
+      <p class="bda-k"><span>During</span>January 16</p>
+      <h3>Face to face time with a room that came to try things.</h3>
+      <ul>
+        <li>Your activation space to sample, demo and sell</li>
+        <li>VIP passes for your team or best clients</li>
+        <li>Event day Story tags and an onsite Reel</li>
+        <li>Official photos featuring your brand</li>
+        <li>Category exclusivity at Platinum and Title</li>
+      </ul>
+    </article>
+    <article class="bda-c rv" style="--c:var(--cyan)">
+      <p class="bda-k"><span>After</span>Follow-up</p>
+      <h3>Turn conversations into customers and prove the return.</h3>
+      <ul>
+        <li>Post-event post or Reel</li>
+        <li>Shared or dedicated email with your offer</li>
+        <li>Opted-in attendee contact list</li>
+        <li>Photos and content you can repost</li>
+        <li>Partnership Performance Report™</li>
+      </ul>
+    </article>
+  </div>
+  <div class="sup rv">
+    <p class="sup-h">Strategic support, built in</p>
+    <div class="sup-row">
+      <div><svg class="ico"><use href="#i-book"/></svg><b>Sponsor Success Playbook™</b><span>Pre-event · all levels</span><p>Your guide to showing up ready: activation, guest engagement and follow-up.</p></div>
+      <div><svg class="ico"><use href="#i-calendar"/></svg><b>Partnership Strategy Session™</b><span>Pre-event · Gold and above</span><p>A working session with our team to shape your activation around your goals.</p></div>
+      <div><svg class="ico"><use href="#i-report"/></svg><b>Partnership Performance Report™</b><span>Post-event · all levels</span><p>A clear report on what your partnership delivered, so you can measure the return.</p></div>
     </div>
   </div>
-</section>
 
-<!-- 04 THE WOW SPONSORSHIP SYSTEM -->
-<section class="wrap sec" id="system" aria-labelledby="sys-title" style="padding-top:0">
-  <div class="sec-head">
-    <div><p class="eyebrow">01 · The mechanism</p><h2 id="sys-title" class="h2 rv">The WOW Sponsorship System<span class="tm">™</span></h2></div>
-    <p class="lede rv">A structured approach to experiential marketing and business development, built to grow brand awareness, create meaningful engagement and open the door to new customers.</p>
-  </div>
-  <div class="pillars">
-    <article class="pillar rv tilt" style="--c:#FF19C5">
-      <div class="k"><span>Pillar 01</span><svg class="ico"><use href="#i-eye"/></svg></div>
-      <h3>Get seen.</h3>
-      <p class="sub">Brand awareness</p>
-      <p>Position your business in front of a health-conscious audience through strategic event placement, digital marketing, brand exposure and promotion.</p>
-      <p class="obj">Get in front of the right people.</p>
-    </article>
-    <article class="pillar rv tilt" style="--c:#FF9C24">
-      <div class="k"><span>Pillar 02</span><svg class="ico"><use href="#i-spark"/></svg></div>
-      <h3>Get engaged.</h3>
-      <p class="sub">Experiential marketing</p>
-      <p>Move beyond impressions. Activations, demos, sampling and conversations let attendees experience your brand rather than simply see it.</p>
-      <p class="obj">Turn attention into connection.</p>
-    </article>
-    <article class="pillar rv tilt" style="--c:#02FFFD">
-      <div class="k"><span>Pillar 03</span><svg class="ico"><use href="#i-chart"/></svg></div>
-      <h3>Get business.</h3>
-      <p class="sub">Customer acquisition</p>
-      <p>Lead generation, compelling offers, relationship building and effective post-event follow-up give you the chance to generate measurable results.</p>
-      <p class="obj">Turn connection into business.</p>
-    </article>
-  </div>
-  <div class="stages rv">
-    <div class="stage-c" style="--c:var(--silver)"><p class="t"><i></i>Before WOW</p><p>Build awareness, prepare your team, develop your activation strategy and generate interest before event day.</p></div>
-    <div class="stage-c" style="--c:var(--gold)"><p class="t"><i></i>During WOW</p><p>You run your activation: engage attendees, demo your products, capture leads and create a memorable brand experience. We run the event and deliver your contracted benefits.</p><p class="note">Strategy support happens before the event. Event-day consulting is not included.</p></div>
-    <div class="stage-c" style="--c:var(--cyan)"><p class="t"><i></i>After WOW</p><p>You follow up, nurture relationships and convert opportunities. We deliver your post-event benefits and your Partnership Performance Report.</p></div>
-  </div>
-  <div class="share rv">
-    <div class="share-c share-we">
-      <h3>WOW is responsible for</h3>
-      <ol><li>Bringing the audience</li><li>Creating the environment</li><li>Delivering the opportunity</li></ol>
+  <div class="night math rv" style="margin-top:16px" id="opportunity">
+    <div class="math-head">
+      <div><p class="eyebrow">The value, illustrated</p><h3>What is one customer worth to you?</h3></div>
+      <p class="lede">Enter the profit one new customer brings you over time. Here's how many it takes to cover each level.</p>
     </div>
-    <div class="share-c share-you">
-      <h3>Our sponsors are responsible for</h3>
-      <ol><li>Bringing an incredible team</li><li>Creating a compelling activation</li><li>Executing sales and follow-up</li></ol>
-    </div>
-    <div class="motto"><b>We do our part. You do yours. Together, we make it happen.</b><span>WOW creates the environment and delivers the opportunity. Sponsors run their own sales and marketing process.</span></div>
-  </div>
-</section>
-
-<!-- 05 THE BUSINESS OPPORTUNITY -->
-<section class="wrap" id="opportunity" aria-labelledby="roi-title">
-  <div class="night">
-    <p class="eyebrow">The business opportunity</p>
-    <h2 id="roi-title" class="h2 rv" style="max-width:15ch;margin-top:16px">What could one new customer be worth?</h2>
-    <p class="lede" style="margin-top:18px">Run your own numbers. Enter your customer lifetime value (LTV) and profit margin to see your break-even point and a hypothetical return.</p>
     <div class="calc" data-calc>
       <div class="calc-in">
-        <label for="c-val"><span>Lifetime value (LTV) <small>· total one customer spends with you over time</small></span><span class="field"><i>$</i><input id="c-val" type="number" inputmode="decimal" min="0" step="50" value="1800" data-k="val"></span></label>
-        <label for="c-cust"><span>Estimated new customers from WOW</span><span class="field"><input id="c-cust" type="number" inputmode="numeric" min="0" step="1" value="3" data-k="cust"><i>customers</i></span></label>
-        <label for="c-margin"><span>Your profit margin <small>· what you keep after costs</small></span><span class="field"><input id="c-margin" type="number" inputmode="numeric" min="1" max="100" step="5" value="50" data-k="margin"><i>%</i></span></label>
-        <label for="c-price"><span>Sponsorship investment</span><span class="field"><select id="c-price" data-k="price"><option value="1500" selected>Silver · $1,500</option><option value="3500">Gold · $3,500</option><option value="5000">Platinum · $5,000</option><option value="10000">Title · $10,000</option></select></span></label>
+        <label for="c-val"><span>Profit per customer over time</span><span class="field"><i>$</i><input id="c-val" type="number" inputmode="decimal" min="1" step="100" value="1000" data-k="val"></span></label>
+        <div class="quick" role="group" aria-label="Try an amount"><button type="button" data-q="500">$500</button><button type="button" data-q="1000">$1,000</button><button type="button" data-q="2500">$2,500</button></div>
       </div>
-      <div aria-live="polite">
-        <ol class="chain">
-          <li><small>Your investment</small><b data-o="price">$1,500</b></li>
-          <li><small>Break-even</small><b data-o="be">2</b><span data-o="be-s">new customers covers it</span></li>
-          <li><small>Hypothetical revenue</small><b data-o="rev">$5,400</b><span>customers × LTV</span></li>
-          <li><small>Hypothetical gross profit</small><b data-o="profit">$2,700</b><span>revenue × your margin</span></li>
-          <li class="wide big-out"><small>Return after your investment</small><b data-o="net">$1,200</b><span data-o="mult">1.8x your investment in gross profit</span></li>
-        </ol>
+      <div class="vt" aria-live="polite">
+        <div class="vt-row" style="--c:var(--silver)"><span class="vt-l"><i></i>Silver<small>$1,500</small></span><b data-need="1500">2</b><span class="vt-s" data-pct="1500"></span></div>
+        <div class="vt-row" style="--c:var(--gold)"><span class="vt-l"><i></i>Gold<small>$3,500</small></span><b data-need="3500">4</b><span class="vt-s" data-pct="3500"></span></div>
+        <div class="vt-row" style="--c:var(--cyan)"><span class="vt-l"><i></i>Platinum<small>$5,000</small></span><b data-need="5000">5</b><span class="vt-s" data-pct="5000"></span></div>
+        <div class="vt-row" style="--c:var(--mag)"><span class="vt-l"><i></i>Title<small>$10,000</small></span><b data-need="10000">10</b><span class="vt-s" data-pct="10000"></span></div>
       </div>
     </div>
-    <p class="fine">These are illustrative examples, not guaranteed results. Revenue is not profit: your costs, offer, team, follow-up and sales process all shape the outcome. Figures exclude the value of brand exposure, content, relationships and referrals.</p>
-    <div class="cta-row" style="margin-top:24px">
-      <a class="btn btn-primary" href="#packages" id="roi-cta">See the Silver package <span class="arr" aria-hidden="true">→</span></a>
-      <a class="btn btn-ghost" href="#contact">Talk through my numbers</a>
-    </div>
+    <p class="fine" data-example>Example: at $1,000 per customer, Gold pays for itself with 4 new customers. That's well under 1% of a 650+ guest room.</p>
+    <p class="fine">Illustrative only, not a guarantee. Leads, sales and revenue depend on your offer, activation and follow-up. Bring us your numbers and we'll walk through them with you.</p>
   </div>
 </section>
 
-<!-- 06 THE WOW VALUE STACK -->
-<section class="wrap sec" id="value" aria-labelledby="vs-title">
-  <div class="sec-head">
-    <div><p class="eyebrow">02 · The value</p><h2 id="vs-title" class="h2 rv">The WOW Value Stack<span class="tm">™</span></h2></div>
-    <p class="lede rv">Every WOW partnership is built to deliver more than event-day exposure: real marketing assets, direct access to customers and strategic support. What you receive depends on your level.</p>
-  </div>
-  <div class="vs">
-    <article class="vs-c rv">
-      <p class="k">Pillar 01</p>
-      <h3>Brand growth &amp; exposure</h3>
-      <p class="tag">Get your brand in front of the right people.</p>
-      <ul>
-        <li><svg class="ico"><use href="#i-check"/></svg>Prime event real estate</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Strategic activation placement</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Social media marketing</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Collaborative content</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Email marketing exposure</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Website branding</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Event signage and brand placement</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Professional photography</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Association with established wellness brands</li>
-      </ul>
-      <p class="obj">Brand awareness before, during and after WOW.</p>
-    </article>
-    <article class="vs-c rv">
-      <p class="k">Pillar 02</p>
-      <h3>Engagement &amp; customer acquisition</h3>
-      <p class="tag">Turn attention into opportunity.</p>
-      <ul>
-        <li><svg class="ico"><use href="#i-check"/></svg>Direct access to a health-conscious audience</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Face-to-face customer interactions</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Experiential brand activations</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Product demos and sampling</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Customer education</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Lead generation</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Eligible attendee contacts, where consent permits</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Post-event marketing</li>
-      </ul>
-      <p class="obj">An environment built for relationships and new business.</p>
-    </article>
-  </div>
-  <div class="support rv">
-    <div class="support-head">
-      <div><p class="k">Pillar 03 · Strategic partnership support</p><h3>Never go into WOW without a game plan.</h3></div>
-      <p>We don't just give you a space. We help you develop a strategy to make the most of it, then show you what was delivered.</p>
-    </div>
-    <div class="res">
-      <article class="res-c">
-        <div class="top-r"><span class="when-tag">Pre-event</span><span class="lvl">Gold and above</span></div>
-        <svg class="ico"><use href="#i-calendar"/></svg>
-        <h4>WOW Partnership Strategy Session™</h4>
-        <p>A personalized consultation to build your partnership strategy before you arrive.</p>
-        <ul>
-          <li><span><b>Activation strategy.</b> Your activation, event offer, team prep and pre-event marketing.</span></li>
-          <li><span><b>Customer acquisition.</b> Engagement, brand interactions, lead capture and sales conversations.</span></li>
-          <li><span><b>Follow-up strategy.</b> Your post-event plan, lead nurturing and measurable objectives.</span></li>
-        </ul>
-        <p class="lim">All consultation happens before the event. You execute your strategy during and after WOW.</p>
-      </article>
-      <article class="res-c">
-        <div class="top-r"><span class="when-tag">Pre-event</span><span class="lvl">All levels</span></div>
-        <svg class="ico"><use href="#i-book"/></svg>
-        <h4>WOW Sponsor Success Playbook™</h4>
-        <p>A self-guided resource that walks your team through the whole partnership.</p>
-        <ul>
-          <li><span>Pre-event prep, building your activation and a compelling offer</span></li>
-          <li><span>Training your event team and engaging attendees</span></li>
-          <li><span>Capturing leads, following up and measuring performance</span></li>
-        </ul>
-        <p class="lim">Arrive equipped to execute your strategy independently.</p>
-      </article>
-      <article class="res-c">
-        <div class="top-r"><span class="when-tag post">Post-event</span><span class="lvl">All levels</span></div>
-        <svg class="ico"><use href="#i-report"/></svg>
-        <h4>WOW Partnership Performance Report™</h4>
-        <p>A post-event summary built for transparency and accountability. Depending on your level and available data:</p>
-        <ul>
-          <li><span>Verified attendance and available audience insights</span></li>
-          <li><span>Available marketing metrics and completed deliverables</span></li>
-          <li><span>Brand photography, observations and growth opportunities</span></li>
-        </ul>
-        <p class="lim">Not ongoing consulting, sales management or execution of your follow-up.</p>
-      </article>
-    </div>
-  </div>
-  <p class="invest rv">Your partnership is more than an event-day expense. It's an investment in brand growth, customer engagement and business opportunity.</p>
-</section>
-
-<!-- FIT -->
-<section class="wrap" aria-labelledby="fit-title">
-  <div class="sec-head">
-    <div><p class="eyebrow">Curated on purpose</p><h2 id="fit-title" class="h2 rv">We say no to some brands</h2></div>
-    <p class="lede rv">Every vendor and sponsor is reviewed. That's why guests trust what they find at WOW, and why your activation gets real attention instead of polite nods.</p>
-  </div>
-  <div class="fit">
-    <div class="fit-c fit-y rv"><h3 style="color:var(--ink)">This is for you if</h3><ul>
-      <li><svg class="ico"><use href="#i-check"/></svg><span>You sell something people want to try: fitness, recovery, supplements, food, tech, longevity or wellness services</span></li>
-      <li><svg class="ico"><use href="#i-check"/></svg><span>You want face-to-face time with people who already invest in their health</span></li>
-      <li><svg class="ico"><use href="#i-check"/></svg><span>You'll bring a great team, a real activation and a follow-up plan</span></li>
-      <li><svg class="ico"><use href="#i-check"/></svg><span>You can back up every claim you make</span></li>
-    </ul></div>
-    <div class="fit-c fit-n rv"><h3 style="color:var(--muted)">This isn't for you if</h3><ul>
-      <li><svg class="ico"><use href="#i-x"/></svg><span>You want a cheap table to drop flyers and leave</span></li>
-      <li><svg class="ico"><use href="#i-x"/></svg><span>Your product makes claims you can't back up</span></li>
-      <li><svg class="ico"><use href="#i-x"/></svg><span>You expect results without engaging guests or following up</span></li>
-    </ul></div>
-  </div>
-</section>
-
-<!-- LEVEL FINDER -->
-<section class="wrap sec" id="finder" aria-labelledby="quiz-title" style="padding-bottom:0">
-  <div class="quiz rv">
-    <div class="quiz-side">
-      <p class="eyebrow">Level finder</p>
-      <h2 id="quiz-title">Which partnership fits your goals?</h2>
-      <p>Three quick questions. We'll point you to the level that matches what you want from WOW.</p>
-      <div class="qbar" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
-    </div>
-    <form class="quiz-main" id="quiz" novalidate>
-      <fieldset class="q on" data-q="0">
-        <p class="qn">Question 1 of 3</p>
-        <legend>What matters most to you at WOW?</legend>
-        <div class="opts">
-          <label class="opt"><input type="radio" name="goal" value="0" id="g0"><span>Get seen<small>Brand awareness and visibility</small></span></label>
-          <label class="opt"><input type="radio" name="goal" value="1" id="g1"><span>Get engaged<small>Content and a strategy session</small></span></label>
-          <label class="opt"><input type="radio" name="goal" value="2" id="g2"><span>Get business<small>Leads and category exclusivity</small></span></label>
-          <label class="opt"><input type="radio" name="goal" value="3" id="g3"><span>Own the event<small>Be the official event partner</small></span></label>
-        </div>
-      </fieldset>
-      <fieldset class="q" data-q="1">
-        <p class="qn">Question 2 of 3</p>
-        <legend>Do you want to be the only brand in your category?</legend>
-        <div class="opts">
-          <label class="opt"><input type="radio" name="list" value="1" id="l1"><span>Yes, no competitors<small>Industry exclusivity is a must</small></span></label>
-          <label class="opt"><input type="radio" name="list" value="0" id="l0"><span>Not a priority<small>Exposure and engagement come first</small></span></label>
-        </div>
-      </fieldset>
-      <fieldset class="q" data-q="2">
-        <p class="qn">Question 3 of 3</p>
-        <legend>What budget are you working with?</legend>
-        <div class="opts">
-          <label class="opt"><input type="radio" name="budget" value="0" id="b0"><span>Around $1,500</span></label>
-          <label class="opt"><input type="radio" name="budget" value="1" id="b1"><span>Around $3,500</span></label>
-          <label class="opt"><input type="radio" name="budget" value="2" id="b2"><span>Around $5,000</span></label>
-          <label class="opt"><input type="radio" name="budget" value="3" id="b3"><span>$10,000 or more</span></label>
-        </div>
-      </fieldset>
-      <div class="result" id="result" aria-live="polite">
-        <p class="qn">Your match</p>
-        <div class="res-card" id="res-card">
-          <p class="res-tier" id="res-tier">Platinum</p>
-          <p class="res-price" id="res-price">$5,000 · two events</p>
-          <p class="res-why" id="res-why"></p>
-          <p class="res-spots" id="res-spots"></p>
-          <p class="res-up" id="res-up" hidden></p>
-        </div>
-        <div class="cta-row">
-          <a class="btn btn-primary" id="res-buy" href="#">Claim Platinum <span class="arr" aria-hidden="true">→</span></a>
-          <a class="btn btn-ghost" id="res-see" href="#packages">See what's included</a>
-        </div>
-        <button type="button" class="linkbtn" id="q-reset">Start over</button>
-      </div>
-      <div class="qnav"><button type="button" class="linkbtn" id="q-back" hidden>Back</button><span></span></div>
-    </form>
-  </div>
-</section>
-
-<!-- 07 CHOOSE YOUR PARTNERSHIP -->
+<!-- 06 CHOOSE YOUR LEVEL -->
 <section class="wrap sec" id="packages" aria-labelledby="pk-title">
   <div class="sec-head" style="margin-bottom:0">
-    <div><p class="eyebrow">03 · Choose your partnership</p><h2 id="pk-title" class="h2 rv">Choose your partnership</h2></div>
-    <p class="lede rv">Four levels, from a spot on the flyer to the official event partner. Higher levels add a second event, more content, strategic support and industry exclusivity.</p>
+    <div><p class="eyebrow">03 · Sponsorship deadline: Tuesday, January 12</p><h2 id="pk-title" class="h2 rv">Choose your level.</h2></div>
+    <p class="lede rv">Four levels, from a spot on the flyer to the official event partner. Higher levels add a second event, more content, strategic support and industry exclusivity. Custom packages available on request.</p>
   </div>
   <div class="pk-grid">
     <article class="pk pk-title-card rv" id="title" style="--c:var(--mag)">
@@ -1127,7 +1058,7 @@ p{margin:0}
 </section>
 
 <!-- 08 THE WOW PARTNERSHIP PROMISE -->
-<section class="wrap" id="promise" aria-labelledby="promise-title">
+<section class="wrap sec" id="promise" style="padding-top:0" aria-labelledby="promise-title">
   <div class="sec-head">
     <div><p class="eyebrow">04 · Your investment. Our commitment.</p><h2 id="promise-title" class="h2 rv">The WOW Partnership Promise<span class="tm">™</span></h2></div>
     <p class="lede rv">We don't just sell sponsorships. We stand behind them, with four guarantees on our part of the partnership.</p>
@@ -1202,54 +1133,38 @@ p{margin:0}
   <p class="not-g">Individual leads, sales, revenue, profit and financial returns are not guaranteed.</p>
 </section>
 
-<!-- 09 SCARCITY & URGENCY -->
-<section class="wrap sec" id="availability" aria-labelledby="av-title">
-  <div class="sec-head">
-    <div><p class="eyebrow">Availability for January 16</p><h2 id="av-title" class="h2 rv">Limited by design</h2></div>
-    <p class="lede rv">Space at a premium event is finite. These are the real numbers, and they only go down. The last day to become a partner is January 12.</p>
-  </div>
-  <div class="avail">
-    <a class="av rv" href="#title" style="--c:var(--mag)"><span class="t">Title</span><b data-left="title">1<small>of 1 left</small></b><div class="meter" data-meter="title"></div><span class="s">Official event partner</span></a>
-    <a class="av rv" href="#platinum" style="--c:var(--cyan)"><span class="t">Platinum</span><b data-left="platinum">2<small>of 3 left</small></b><div class="meter" data-meter="platinum"></div><span class="s">Includes category exclusivity</span></a>
-    <a class="av rv" href="#gold" style="--c:var(--gold)"><span class="t">Gold</span><b data-left="gold">3<small>of 5 left</small></b><div class="meter" data-meter="gold"></div><span class="s">Bigger footprint plus strategy session</span></a>
-    <a class="av rv" href="#silver" style="--c:var(--silver)"><span class="t">Silver</span><b data-left="silver">7<small>of 10 left</small></b><div class="meter" data-meter="silver"></div><span class="s">Activation space at WOW</span></a>
-  </div>
-  <div class="scarce-notes">
-    <div class="sn rv"><svg class="ico"><use href="#i-crown"/></svg><div><b>Exclusive categories go first</b><p>Each Platinum or Title partner locks one business category for January 16, and Title keeps it for both events. Once your category is claimed, no competitor can be accepted at that event.</p></div></div>
-    <div class="sn rv"><svg class="ico"><use href="#i-map"/></svg><div><b>Placement follows sign-up order</b><p>Premium activation placements are limited and assigned as partners claim them.</p></div></div>
-  </div>
-  <div class="cd-wrap rv">
-    <p id="cd-label">Sponsorships close Tuesday, January 12<span>WOW at Full Sail University · Saturday, January 16 · 12 to 4 PM</span></p>
-    <div class="cd" aria-label="Time left to become a sponsor">
-      <div><b data-cd="d">44</b><span>days</span></div><div><b data-cd="h">00</b><span>hours</span></div><div><b data-cd="m">00</b><span>min</span></div><div><b data-cd="s">00</b><span>sec</span></div>
-    </div>
-  </div>
-</section>
 
-<!-- 10 FINAL CTA -->
-<section class="wrap" id="close" aria-labelledby="close-title">
+<!-- 08 CLOSE + AVAILABILITY -->
+<section class="wrap sec" id="close" aria-labelledby="close-title" style="padding-top:0">
   <div class="close">
-    <p class="eyebrow">Become a WOW partner</p>
+    <p class="eyebrow">Sponsorship deadline · Tuesday, January 12</p>
     <h2 id="close-title" class="rv"><span>Incredible brands.</span><span>Incredible people.</span><span class="grad">Incredible opportunities.</span></h2>
-    <div class="trio">
-      <div><b>The System</b><span>creates the opportunity.</span></div>
-      <div><b>The Value Stack</b><span>delivers the benefits.</span></div>
-      <div><b>The Promise</b><span>backs the investment.</span></div>
+    <div class="avail avail-in">
+      <a class="av" href="#title" style="--c:var(--mag)"><span class="t">Title</span><b data-left="title">1<small>of 1 left</small></b><div class="meter" data-meter="title"></div></a>
+      <a class="av" href="#platinum" style="--c:var(--cyan)"><span class="t">Platinum</span><b data-left="platinum">2<small>of 3 left</small></b><div class="meter" data-meter="platinum"></div></a>
+      <a class="av" href="#gold" style="--c:var(--gold)"><span class="t">Gold</span><b data-left="gold">3<small>of 5 left</small></b><div class="meter" data-meter="gold"></div></a>
+      <a class="av" href="#silver" style="--c:var(--silver)"><span class="t">Silver</span><b data-left="silver">7<small>of 10 left</small></b><div class="meter" data-meter="silver"></div></a>
+    </div>
+    <div class="cd-mini">
+      <p id="cd-label">Sponsorships close January 12</p>
+      <div class="cd" aria-label="Time left to become a sponsor">
+        <div><b data-cd="d">40</b><span>days</span></div><div><b data-cd="h">00</b><span>hours</span></div><div><b data-cd="m">00</b><span>min</span></div><div><b data-cd="s">00</b><span>sec</span></div>
+      </div>
     </div>
     <div class="cta-row">
-      <a class="btn btn-primary btn-xl" href="#packages">Become a WOW partner <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn btn-primary btn-xl" href="#packages">Choose my level <span class="arr" aria-hidden="true">→</span></a>
       <a class="btn btn-ghost btn-xl" href="#contact">Contact our team</a>
     </div>
   </div>
 </section>
 
-<!-- PARTNERSHIP CALL -->
-<section class="wrap sec" id="contact" aria-labelledby="ct-title">
+<!-- 09 CONTACT + FAQ -->
+<section class="wrap sec" id="contact" aria-labelledby="ct-title" style="padding-top:0">
   <div class="contact">
     <div class="contact-side">
       <p class="eyebrow">Contact our partnership team</p>
       <h2 id="ct-title" class="story-h rv">Every brand has its own story.</h2>
-      <p class="lede">Have a question, or want a partnership built around your goals? Send us a note and our team will email you back.</p>
+      <p class="lede">Want a sponsorship built around your goals, or a custom package? Send us a note and we'll email you back.</p>
       <div class="team">
         <div class="avs" aria-hidden="true"><i style="background:#FF19C5">M</i><i style="background:#FFC923">G</i><i style="background:#02FFFD">D</i></div>
         <p>Mike, Graham &amp; Duncan<small>The WOW partnership team</small></p>
@@ -1258,7 +1173,13 @@ p{margin:0}
         <div><span>Email</span><a href="mailto:HG@wowlakenona.com?subject=WOW%20partnership">HG@wowlakenona.com</a><button type="button" class="copy" data-copy="HG@wowlakenona.com">Copy</button></div>
         <div><span>Call</span><a href="tel:+13214879090">(321) 487-9090</a><button type="button" class="copy" data-copy="(321) 487-9090">Copy</button></div>
       </div>
-      <p class="ps"><b>P.S.</b> Get seen, get engaged, get business, backed by four guarantees. There's one Title spot, two Platinum and three Gold left for January 16, and sign-ups close January 12. <a href="#packages">Claim your level</a> and lock it in.</p>
+      <div class="qa qa-tight">
+        <details open><summary>Which level is right for me?<i aria-hidden="true"></i></summary><p>Want to get seen: Silver. Want content and a strategy session: Gold. Want leads and your category to yourself: Platinum. Want to own the event: Title.</p></details>
+        <details><summary>Is a WOW sponsorship risk-free?<i aria-hidden="true"></i></summary><p>No sponsorship is risk-free, and we won't pretend otherwise. We stand behind our part with four guarantees. Leads, sales and revenue depend on your activation and follow-up, so those aren't guaranteed.</p></details>
+        <details><summary>Do you help us on event day?<i aria-hidden="true"></i></summary><p>Our strategy support happens before the event: the Playbook at every level and a Strategy Session at Gold and above. On event day we run the event and deliver your benefits, and your team runs your activation.</p></details>
+        <details><summary>How do I pay, and what happens next?<i aria-hidden="true"></i></summary><p>Hit any Claim button and check out securely with Square. Our team then reaches out with event details, your Playbook and, at Gold and above, a time for your Strategy Session.</p></details>
+        <details><summary>Do you accept every brand?<i aria-hidden="true"></i></summary><p>No. We review every sponsor and vendor and turn away unsupported claims, hidden risks and gimmicks. That protects the room you're paying to reach.</p></details>
+      </div>
     </div>
     <form class="form rv" id="lead" novalidate>
       <h3>Email our partnership team</h3>
@@ -1279,27 +1200,6 @@ p{margin:0}
       <p class="form-ok" id="lead-ok" role="status"></p>
       <p class="note">Opens your email with everything filled in, addressed to HG@wowlakenona.com.</p>
     </form>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="wrap sec" id="faq" aria-labelledby="faq-title" style="padding-top:0">
-  <div class="faq-grid">
-    <div>
-      <p class="eyebrow">Straight answers</p>
-      <h2 id="faq-title" class="h2 rv">Questions brands ask us</h2>
-      <p class="lede">Don't see yours? Call or email us and we'll answer it straight.</p>
-    </div>
-    <div class="qa">
-      <details open><summary>Which level is right for me?<i aria-hidden="true"></i></summary><p>Want to get seen: Silver. Want content and a strategy session: Gold. Want leads and your category to yourself: Platinum. Want to own the event: Title. Or take the <a href="#finder">level finder</a>.</p></details>
-      <details><summary>Is a WOW sponsorship risk-free?<i aria-hidden="true"></i></summary><p>No sponsorship is risk-free, and we won't pretend otherwise. What we do is stand behind our part: a 400+ attendance guarantee, a 100% delivery guarantee, industry exclusivity at Platinum and above, and event investment protection. Leads, sales and revenue depend on your activation and follow-up, so those aren't guaranteed.</p></details>
-      <details><summary>Who comes to WOW?<i aria-hidden="true"></i></summary><p>People who bought a ticket to spend an afternoon on sauna, cold plunge, fitness classes and wellness brands. Most are 25 to 45, about 60% women, and higher-income professionals, owners and executives from Lake Nona and Central Florida who already spend on wellness. 1,800+ guests came to our first 3 events, 650 came to WOW After Dark, and we expect 650+ at every event.</p></details>
-      <details><summary>Do you help us on event day?<i aria-hidden="true"></i></summary><p>Our strategy support happens before the event: the Success Playbook at every level and a personal Strategy Session at Gold and above. On event day our team runs the event and delivers your contracted benefits, and your team runs your activation.</p></details>
-      <details><summary>Why is there only one title spot?<i aria-hidden="true"></i></summary><p>Because the title partner is the official event partner of WOW, with its logo on all of our marketing. There can only be one.</p></details>
-      <details><summary>Can I get a custom package?<i aria-hidden="true"></i></summary><p>Yes. Tell us what you want out of WOW and we'll build a partnership around it. Use the form above, email HG@wowlakenona.com or call (321) 487-9090.</p></details>
-      <details><summary>How do I pay, and what happens next?<i aria-hidden="true"></i></summary><p>Hit any Claim button and check out securely with Square. It takes about a minute. Our team then reaches out with event details, your Playbook and, at Gold and above, a time for your Strategy Session.</p></details>
-      <details><summary>Do you accept every brand?<i aria-hidden="true"></i></summary><p>No. Every vendor and sponsor is reviewed. We turn away brands that make claims they can't back up, hide risks or push gimmicks.</p></details>
-    </div>
   </div>
 </section>
 </main>
@@ -1329,46 +1229,39 @@ p{margin:0}
 
   /* Square checkout links, one place to edit */
   var TIERS={
-    silver:{name:'Silver',price:'$1,500',ev:'one event',url:'https://square.link/u/oj8z46fw',c:'var(--silver)'},
-    gold:{name:'Gold',price:'$3,500',ev:'one event',url:'https://square.link/u/KAEJfCkH',c:'var(--gold)'},
-    platinum:{name:'Platinum',price:'$5,000',ev:'two events',url:'https://square.link/u/MtokCqhf',c:'var(--cyan)'},
-    title:{name:'Title',price:'$10,000',ev:'two events',url:'https://square.link/u/CSoaCFHK',c:'var(--mag)'}
+    silver:{name:'Silver',url:'https://square.link/u/oj8z46fw'},
+    gold:{name:'Gold',url:'https://square.link/u/KAEJfCkH'},
+    platinum:{name:'Platinum',url:'https://square.link/u/MtokCqhf'},
+    title:{name:'Title',url:'https://square.link/u/CSoaCFHK'}
   };
-  var ORDER=['silver','gold','platinum','title'];
-
   /* Spots left and total per level. Update as partners sign. 0 left shows Sold out and disables checkout. */
   var SPOTS={title:1,platinum:2,gold:3,silver:7};
   var TOTAL={title:1,platinum:3,gold:5,silver:10};
   /* Last day to sign up: end of January 12, Eastern time */
   var DEADLINE=new Date('2027-01-12T23:59:59-05:00');
+  var EXPECTED=650;
 
-  /* sync Square links from TIERS */
-  $$('[data-pkg]').forEach(function(a){var t=TIERS[a.getAttribute('data-pkg')];if(t&&a.id!=='res-buy')a.href=t.url});
-
+  $$('[data-pkg]').forEach(function(a){var t=TIERS[a.getAttribute('data-pkg')];if(t)a.href=t.url});
   function spotsText(k){var n=SPOTS[k];if(n<=0)return 'Sold out';if(TOTAL[k]>SPOTS[k])return n+' of '+TOTAL[k]+' left';return 'Only '+n+' spot'+(n===1?'':'s')}
   $$('[data-spots]').forEach(function(b){var k=b.getAttribute('data-spots');b.textContent=spotsText(k);
     if(SPOTS[k]<=0){var card=document.getElementById(k);if(card){card.classList.add('sold');$$('a[data-pkg]',card).forEach(function(a){a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.firstChild.textContent='Sold out '})}}});
-  $$('[data-left]').forEach(function(b){var k=b.getAttribute('data-left'),n=Math.max(0,SPOTS[k]);b.innerHTML=n+'<small>'+(n?(TOTAL[k]>1&&TOTAL[k]!==n?'of '+TOTAL[k]+' left':(TOTAL[k]===1?'of 1 left':'left')):'sold out')+'</small>'});
+  $$('[data-left]').forEach(function(b){var k=b.getAttribute('data-left'),n=Math.max(0,SPOTS[k]);b.innerHTML=n+'<small>'+(n?'of '+TOTAL[k]+' left':'sold out')+'</small>'});
   $$('[data-meter]').forEach(function(m){var k=m.getAttribute('data-meter'),h='';for(var i=0;i<TOTAL[k];i++)h+='<i'+(i<SPOTS[k]?' class="on"':'')+'></i>';m.innerHTML=h;m.setAttribute('aria-label',SPOTS[k]+' of '+TOTAL[k]+' available')});
 
-  /* countdown to the real event start */
+  /* countdown */
   var cdEls={};$$('[data-cd]').forEach(function(e){cdEls[e.getAttribute('data-cd')]=e});
-  var barDays=$('[data-days-bar]');
+  var barDays=$('[data-days-bar]'),closed=false;
   function pad(n){return (n<10?'0':'')+n}
   function tick(){var ms=Math.max(0,DEADLINE-new Date()),d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,sec=Math.floor(ms/1e3)%60;
     if(cdEls.d){cdEls.d.textContent=d;cdEls.h.textContent=pad(h);cdEls.m.textContent=pad(m);cdEls.s.textContent=pad(sec)}
     if(barDays)barDays.textContent=ms>0?(d>0?d+' days left to sign up · Closes Jan 12':'Last day to sign up'):'Sponsorships are closed';
-    if(ms<=0&&!closed){closed=true;$$('a[data-pkg]').forEach(function(a){a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.style.pointerEvents='none';a.style.opacity='.5'});var cl=$('#cd-label');if(cl)cl.innerHTML='Sponsorships are closed<span>Contact us about the next WOW</span>'}}
-  var closed=false;
+    if(ms<=0&&!closed){closed=true;$$('a[data-pkg]').forEach(function(a){a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.style.pointerEvents='none';a.style.opacity='.5'});var cl=$('#cd-label');if(cl)cl.textContent='Sponsorships are closed. Contact us about the next WOW.'}}
   tick();setInterval(tick,1000);
 
-  /* marquee */
-  /* Partner logos: [name, image file in img/partners/ or '' for initials, 'full' keeps the logo's colors on hover] */
+  /* partner ticker */
   var brands=[['Lake Nona Wave Hotel','wave.svg','full'],['Lake Nona','lakenona.svg'],['Upgrade Labs','upgrade.svg'],['Chilly GOAT','chillygoat.svg','full'],['ICON Park','iconpark.png','full'],['Lake Nona Performance Club','lnpc.svg','full'],['Florida Fashion Shows','ffs.png','full'],['Serotonin','serotonin.png'],['HiLi Fitness','hili.png']];
-  var dots=['var(--mag)','var(--orange)','var(--cyan)'];
-  var el=$('#brands'),h='';for(var k=0;k<2;k++)brands.forEach(function(b,i){
-    var lg=b[1]?'<img src="img/partners/'+b[1]+'" alt="" loading="lazy" decoding="async"'+(b[2]==='full'?' class="full"':'')+'>':'<i class="mono" style="--c:'+dots[i%3]+'">'+b[2]+'</i>';
-    h+='<div class="pt"'+(k?' aria-hidden="true"':'')+'>'+lg+'<span>'+b[0]+'</span></div>'});el.innerHTML=h;
+  var el=$('#brands'),h='';for(var k=0;k<2;k++)brands.forEach(function(b){
+    h+='<div class="pt"'+(k?' aria-hidden="true"':'')+'><img src="img/partners/'+b[1]+'" alt="" loading="lazy" decoding="async"'+(b[2]==='full'?' class="full"':'')+'><span>'+b[0]+'</span></div>'});el.innerHTML=h;
 
   /* headline words */
   $$('.words').forEach(function(n){var i=0;
@@ -1384,7 +1277,7 @@ p{margin:0}
     $$('[data-count]').forEach(function(b){io.observe(b)});
   }
 
-  /* progress, nav */
+  /* progress, nav steps */
   var prog=$('#prog'),top=$('#top'),ticking=false;
   function onScroll(){ticking=false;var d=document.documentElement,max=d.scrollHeight-d.clientHeight;prog.style.setProperty('--p',max>0?(d.scrollTop/max).toFixed(4):0);top.classList.toggle('scrolled',d.scrollTop>10)}
   addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
@@ -1408,51 +1301,18 @@ p{margin:0}
       c.style.transition='transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .4s'});
   }
 
-  /* level finder */
-  var quiz=$('#quiz'),qs=$$('.q',quiz),bars=$$('.qbar i'),back=$('#q-back'),cur=0,ans={};
-  function show(i){cur=i;qs.forEach(function(q,k){q.classList.toggle('on',k===i)});bars.forEach(function(b,k){b.classList.toggle('on',k<=Math.min(i,2))});back.hidden=i===0||i>2;$('#result').classList.toggle('on',i>2)}
-  function result(){
-    var goal=+ans.goal,excl=+ans.list,budget=+ans.budget;
-    var want=Math.max(goal,excl?2:0),rec=Math.min(want,budget),key=ORDER[rec],t=TIERS[key];
-    var why={
-      silver:'Your brand on the flyer, a 10x20 activation space, 4 VIP passes, the Sponsor Success Playbook and a Performance Report. The smart way to get seen by the WOW crowd.',
-      gold:'A 20x20 plus a 10x20 space, a carousel, a Story, the post-event Reel and a personal Strategy Session before the event. Built to get engaged.',
-      platinum:'Two events, top-tier placement, industry exclusivity, the attendee contact list and a dedicated email to our list. Built to get business.',
-      title:'The official event partner of WOW: your logo on all of our marketing, staff in your shirts, industry exclusivity at both events and everything in Platinum. Only one brand gets this.'
-    }[key];
-    $('#res-card').style.setProperty('--c',t.c);
-    $('#res-tier').textContent=t.name+' partner';
-    $('#res-price').textContent=t.price+' · '+t.ev;
-    $('#res-why').textContent=why;
-    $('#res-spots').textContent=spotsText(key)+' for January 16';
-    var up=$('#res-up');
-    if(want>rec){var w=TIERS[ORDER[want]];up.hidden=false;up.textContent=(excl&&want===2?'Industry exclusivity starts at Platinum ('+w.price+'). ':'Your goals point to '+w.name+' ('+w.price+'). ')+'Questions? Contact our team below.'}else up.hidden=true;
-    var buy=$('#res-buy');buy.href=t.url;buy.setAttribute('data-pkg',key);buy.firstChild.textContent='Claim '+t.name+' · '+t.price+' ';
-    $('#res-see').href='#'+key;
-    show(3);
-  }
-  quiz.addEventListener('change',function(e){var n=e.target.name;if(!n)return;ans[n]=e.target.value;setTimeout(function(){if(cur<2)show(cur+1);else result()},reduce?0:260)});
-  back.addEventListener('click',function(){if(cur>0)show(cur-1)});
-  $('#q-reset').addEventListener('click',function(){quiz.reset();ans={};show(0)});
-  $('#res-see').addEventListener('click',function(){var id=this.getAttribute('href').slice(1),c=document.getElementById(id);if(c)setTimeout(function(){c.classList.remove('flash');void c.offsetWidth;c.classList.add('flash')},500)});
-  quiz.addEventListener('submit',function(e){e.preventDefault()});
-
-  /* business opportunity calculator */
+  /* customers to cover each level */
   $$('[data-calc]').forEach(function(c){
-    function v(k){var n=parseFloat(c.querySelector('[data-k="'+k+'"]').value);return isFinite(n)&&n>0?n:0}
-    function m(n){return (n<0?'-$':'$')+Math.round(Math.abs(n)).toLocaleString('en-US')}
-    function o(k,t){var n=c.querySelector('[data-o="'+k+'"]');if(n)n.textContent=t}
-    function run(){
-      var val=v('val'),cust=v('cust'),margin=Math.min(100,v('margin'))/100,price=v('price');
-      var rev=val*cust,profit=rev*margin,net=profit-price,per=val*margin;
-      var be=per>0?Math.ceil(price/per):0;
-      o('price',m(price));o('rev',m(rev));o('profit',m(profit));o('net',m(net));
-      o('be',per>0?String(be):'n/a');
-      o('be-s',per>0?(be===1?'new customer covers it':'new customers cover it')+' · '+(be/400*100).toFixed(1).replace(/\.0$/,'')+'% of the 400 guaranteed attendees':'Enter your LTV and profit margin');
-      o('mult',price?(profit/price).toFixed(1).replace(/\.0$/,'')+'x your investment in gross profit':'');
-      var key={1500:'silver',3500:'gold',5000:'platinum',10000:'title'}[price];
-      var cta=$('#roi-cta');if(cta&&key){cta.href='#'+key;cta.firstChild.textContent='See the '+TIERS[key].name+' package '}}
-    $$('input,select',c).forEach(function(i){i.addEventListener('input',run);i.addEventListener('change',run)});run();
+    var inp=c.querySelector('[data-k="val"]');
+    function m(n){return '$'+Math.round(n).toLocaleString('en-US')}
+    function run(){var v=parseFloat(inp.value);if(!isFinite(v)||v<=0)v=0;
+      $$('[data-need]',c).forEach(function(b){var p=+b.getAttribute('data-need'),n=v?Math.ceil(p/v):0;b.innerHTML=(v?n:'n/a')+'<small>'+(n===1?' customer':' customers')+'</small>';
+        var s=c.querySelector('[data-pct="'+p+'"]');if(s){var pct=n/EXPECTED*100;s.textContent=v?(pct<1?'under 1%':pct.toFixed(1).replace(/\.0$/,'')+'%')+' of the room':''}});
+      var g=v?Math.ceil(3500/v):0,ex=document.querySelector('[data-example]');
+      if(ex)ex.textContent=v?'Example: at '+m(v)+' per customer, Gold pays for itself with '+g+' new customer'+(g===1?'':'s')+'. That\'s '+((g/EXPECTED*100)<1?'well under 1%':(g/EXPECTED*100).toFixed(1)+'%')+' of a 650+ guest room.':'';
+      $$('[data-q]',c).forEach(function(b){b.classList.toggle('on',+b.getAttribute('data-q')===v)})}
+    inp.addEventListener('input',run);
+    $$('[data-q]',c).forEach(function(b){b.addEventListener('click',function(){inp.value=b.getAttribute('data-q');run()})});run();
   });
 
   /* sticky bar */
@@ -1470,7 +1330,7 @@ p{margin:0}
     try{navigator.clipboard.writeText(t).then(ok,function(){sel(b)})}catch(e){sel(b)}})});
   function sel(b){var a=b.parentNode.querySelector('a');var r=document.createRange();r.selectNodeContents(a);var s=getSelection();s.removeAllRanges();s.addRange(r)}
 
-  /* partnership call form: opens a prefilled email */
+  /* contact form */
   var lead=$('#lead');
   lead.addEventListener('submit',function(e){
     e.preventDefault();
