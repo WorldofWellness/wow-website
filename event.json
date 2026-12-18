@@ -13,6 +13,8 @@
   "price": 49.97,
   "squadPrice": null,
   "capacity": 600,
+  "maxCapacity": null,
+  "_maxCapacityNote": "The venue's confirmed max headcount. Fills the \"Capped at\" lines on the homepage (stats line, Lock in your spot, final CTA). null hides all three.",
   "priceStepNote": null,
   "promo": {
     "text": "Christmas Sale: 25% off with code GIFT25 through Christmas Day.",

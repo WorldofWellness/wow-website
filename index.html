@@ -546,7 +546,7 @@ a.sp-tile:hover .sp-text span,a.sp-tile:focus-visible .sp-text span{color:var(--
   </section>
 
   <div class="wrap">
-    <p class="proofbar"><span><b data-ev="totalGuests"></b> guests across our first <span data-ev="eventsHeld"></span> events</span><span><b data-ev="lastEventGuests"></b> at the last one</span><span>Capped at <b data-ev="capacity"></b></span></p>
+    <p class="proofbar"><span><b data-ev="totalGuests"></b> guests across our first <span data-ev="eventsHeld"></span> events</span><span><b data-ev="lastEventGuests"></b> at the last one</span><span data-if="maxCapacity" hidden>Capped at <b data-ev="maxCapacity"></b></span></p>
   </div>
 
   <div class="marq-wrap" aria-hidden="true" style="margin-top:20px">
@@ -679,7 +679,7 @@ a.sp-tile:hover .sp-text span,a.sp-tile:focus-visible .sp-text span{color:var(--
     <div class="block dark tix-grid">
       <div class="tix-head">
           <h2 id="tix-title" class="cap h3 rv">Lock in your spot</h2>
-          <p class="tix-cap rv d1">Capped at <span data-ev="capacity"></span>. Prices rise as we get closer. <span data-if="priceStepNote" hidden><span data-ev="priceStepNote"></span></span></p>
+          <p class="tix-cap rv d1"><span data-if="maxCapacity" hidden>Capped at <span data-ev="maxCapacity"></span>. </span>Prices rise as we get closer. <span data-if="priceStepNote" hidden><span data-ev="priceStepNote"></span></span></p>
       </div>
       <div class="tix-left" style="justify-content:flex-start">
         <div class="tcard rv d1">
@@ -732,7 +732,7 @@ a.sp-tile:hover .sp-text span,a.sp-tile:focus-visible .sp-text span{color:var(--
   <section class="wrap sec" aria-labelledby="final-title">
     <div class="block final" style="background:var(--ink-2);color:var(--white);box-shadow:inset 0 0 0 2px var(--ink-3)">
       <h2 id="final-title" class="cap h2 rv" style="max-width:14ch"><span data-details><span data-ev="dateShort"></span></span><span data-nodetails>The next WOW</span> is happening with or without you</h2>
-      <p class="lede rv d1" style="margin-top:20px;max-width:52ch">Unlimited sauna and cold plunge, <span data-ev="brands"></span> brands, classes, challenges and a live DJ, for less than a night out. Capped at <span data-ev="capacity"></span> people. Prices rise as the day gets closer, so today's price is the best one you'll see.</p>
+      <p class="lede rv d1" style="margin-top:20px;max-width:52ch">Unlimited sauna and cold plunge, <span data-ev="brands"></span> brands, classes, challenges and a live DJ, for less than a night out. <span data-if="maxCapacity" hidden>Capped at <span data-ev="maxCapacity"></span> people. </span>Prices rise as the day gets closer, so today's price is the best one you'll see.</p>
       <div class="buy-stack rv d2" style="margin-top:30px">
         <a class="btn b-ink btn-xl" href="#tickets" data-cta="final" style="background:var(--hot);color:var(--ink)">Get my ticket · <span data-ev="price"></span> <span class="arr" aria-hidden="true">→</span></a>
         <ul class="guar"><li>Full refund within 24 hours</li><li>Something came up? Move your ticket to the next WOW</li><li>If we cancel, you're refunded automatically</li></ul>
@@ -1289,7 +1289,7 @@ a.sp-tile:hover .sp-text span,a.sp-tile:focus-visible .sp-text span{color:var(--
       weekday:f({weekday:'long'}),
       time:e.time,venueName:e.venueName,city:e.city,venue:e.venueName+', '+e.city,address:e.address,
       price:money(e.price),squadPrice:e.squadPrice!=null?money(e.squadPrice):'',
-      capacity:Number(e.capacity).toLocaleString('en-US'),priceStepNote:e.priceStepNote||'',
+      capacity:Number(e.capacity).toLocaleString('en-US'),maxCapacity:e.maxCapacity?Number(e.maxCapacity).toLocaleString('en-US'):'',priceStepNote:e.priceStepNote||'',
       classesComma:cls.join(', '),classesAnd:andList(cls),
       totalGuests:P.totalGuests,eventsHeld:String(P.eventsHeld),lastEventGuests:Number(P.lastEventGuests).toLocaleString('en-US'),brands:P.brands,
       creatorPerTicket:'$'+per,creator25:'$'+(per*25).toLocaleString('en-US'),creator100:'$'+(per*100).toLocaleString('en-US'),
