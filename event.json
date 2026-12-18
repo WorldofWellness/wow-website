@@ -14,6 +14,12 @@
   "squadPrice": null,
   "capacity": 600,
   "priceStepNote": null,
+  "promo": {
+    "text": "Christmas Sale: 25% off with code GIFT25 through Christmas Day.",
+    "code": "GIFT25",
+    "ends": "2026-12-26T00:00:00-05:00"
+  },
+  "_promoNote": "Shown above the hero ticket button until 'ends' (Eastern time), then hidden automatically. Set promo to null to remove it.",
   "countdownTarget": "2027-01-16T12:00:00-05:00",
   "ticketLink": "https://sweatpals.com/event/wow-winter-park-nov-22/2026-11-22",
   "_ticketLinkNote": "Reference only. The live checkout embed in index.html (event alias wow-winter-park-nov-22, price tier 0695c93d-49fb-4671-a49f-8367e821a9a4) is left exactly as it is.",
