@@ -9,6 +9,10 @@ const PAGES = {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // Old Shopify privacy policy address, still linked from outside the site.
+    if (url.pathname === '/policies/privacy-policy' || url.pathname === '/policies/privacy-policy/') {
+      return Response.redirect(url.origin + '/privacy', 301);
+    }
     const page = PAGES[url.hostname];
     if (page && url.pathname === '/') {
       url.pathname = page;
