@@ -72,6 +72,9 @@
   /* eslint-enable */
   // The pixel would otherwise send its own PageView on in-app navigation; route changes are sent by wowPixel.page instead.
   w.fbq.disablePushState = true;
+  // fbevents.js drops a PageView whose URL matches the previous one ignoring the #hash, which would swallow every
+  // route change in index.html (#sponsor, #about, ...). wowPixel.page already guarantees one PageView per page change.
+  w.fbq.allowDuplicatePageViews = true;
   // No automatic button-click events and no automatic advanced matching.
   w.fbq('set', 'autoConfig', false, PIXEL_ID);
   w.fbq('init', PIXEL_ID);
