@@ -5,6 +5,9 @@
   "_showEventDetailsNote": "false hides every date, time, location and the countdown across the site. Set to true to bring them all back in their original layout.",
 
   "eventNumber": 4,
+  "eventId": "wow-2027-01-16-full-sail",
+  "eventName": "WOW World of Wellness at Full Sail University, Jan 16 2027",
+  "_eventIdNote": "Sent to the Meta Pixel as content_ids and content_name. Give every new event its own eventId (wow-YYYY-MM-DD-venue) and never reuse one.",
   "date": "2027-01-16",
   "time": "12 to 4pm",
   "venueName": "Full Sail University",

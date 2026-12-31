@@ -13,6 +13,7 @@
 <meta property="og:image" content="https://wowlakenona.com/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="event.json" as="fetch" crossorigin="anonymous">
+<script src="/js/meta-pixel.js"></script>
 <script>document.documentElement.className+=' ev-wait'</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1117,6 +1118,7 @@ a.sp-tile:hover .sp-text span,a.sp-tile:focus-visible .sp-text span{color:var(--
     var h=(location.hash||'#home').slice(1);
     var page=PAGES.indexOf(h)>-1?h:(SUB[h]||'home');
     $$('.page').forEach(function(p){p.hidden=p.getAttribute('data-page')!==page});
+    if(window.wowPixel)wowPixel.page(page);
     $$('[data-nav]').forEach(function(a){if(a.getAttribute('data-nav')===page){a.setAttribute('aria-current','page')}else{a.removeAttribute('aria-current')}});
     closeMenu();
     var target=PAGES.indexOf(h)>-1?null:document.getElementById(h);
@@ -1360,6 +1362,7 @@ a.sp-tile:hover .sp-text span,a.sp-tile:focus-visible .sp-text span{color:var(--
     TARGET=new Date(e.countdownTarget).getTime();tick();
     buildRail(T);buildFaq(T,e.logistics||{});
     $$('[data-words-after]').forEach(splitWords);
+    if(window.wowPixel)wowPixel.setEvent(SHOW&&e.date?{id:e.eventId||('wow-'+e.date),name:e.eventName||('WOW World of Wellness '+e.date),price:typeof e.price==='number'?e.price:null}:null);
     document.documentElement.classList.remove('ev-wait');
   }
   function loadEvent(n){
