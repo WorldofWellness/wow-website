@@ -407,6 +407,8 @@ img{max-width:100%}
 .flow li b{font-weight:800}
 .f label.cbx{display:flex;align-items:center;gap:12px;margin:0;font-weight:600;font-size:17px;cursor:pointer}
 .f .cbx input{flex:0 0 22px;width:22px;height:22px;min-height:0;padding:0;border-radius:6px;accent-color:var(--heat)}
+#su-sms{margin-top:3px}
+.cbx:has(#su-sms){align-items:flex-start;font-size:16px;line-height:1.5}
 .cbx-group{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px 24px;min-width:0}
 .cbx-group legend{float:left;width:100%;padding:0;font-weight:700;font-size:16px;margin:0 0 4px 8px}
 .f select{width:100%;min-height:58px;padding:14px 48px 14px 22px;border-radius:22px;border:0;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%230A0A0A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 18px center;font:inherit;font-size:18px;color:var(--ink);-webkit-appearance:none;appearance:none}
@@ -763,7 +765,7 @@ a.sp-tile:hover .sp-text span,a.sp-tile:focus-visible .sp-text span{color:var(--
     </div>
   </section>
 
-  <section class="wrap sec" aria-labelledby="su-title">
+  <section class="wrap sec" id="remind" aria-labelledby="su-title">
     <div class="block flex" style="background:var(--bone);align-items:center">
       <div style="flex:1 1 400px">
         <h2 id="su-title" class="cap h2 rv">Not ready to buy yet?</h2>
@@ -772,8 +774,8 @@ a.sp-tile:hover .sp-text span,a.sp-tile:focus-visible .sp-text span{color:var(--
       <div style="flex:1 1 400px">
         <form class="form" data-form="Reminder list" data-tag="lead" data-to="info@wowlakenona.com" novalidate>
           <div class="f full"><label for="su-email">Email <span class="req" aria-hidden="true">*</span></label><input id="su-email" name="Email" type="email" autocomplete="email" required placeholder="you@email.com"></div>
-          <div class="f full"><label for="su-phone">Phone (optional, for a text reminder)</label><input id="su-phone" name="Phone" type="tel" autocomplete="tel"></div>
-          <div class="f full"><label class="cbx"><input type="checkbox" id="su-sms" name="SMS consent" value="Yes"><span>Yes, text me a reminder about WOW. Msg &amp; data rates may apply. Reply STOP to opt out. See our <a href="/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label></div>
+          <div class="f full"><label for="su-phone">Mobile number (optional)</label><input id="su-phone" name="Phone" type="tel" autocomplete="tel"></div>
+          <div class="f full"><label class="cbx"><input type="checkbox" id="su-sms" name="SMS consent" value="Yes"><span>Yes, I agree to receive recurring automated marketing and promotional text messages from WOW World of Wellness, including event announcements, ticket offers and reminders, at the mobile number provided. Consent is not a condition of any purchase. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to cancel or HELP for help. See our <a href="/sms-terms" target="_blank" rel="noopener">SMS Terms</a> and <a href="/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label></div>
           <div class="full"><button class="btn b-ink" type="submit">Remind me <span class="arr" aria-hidden="true">→</span></button><p class="form-small">A few emails per event. No spam. Unsubscribe anytime.</p></div>
         </form>
       </div>
@@ -1073,7 +1075,7 @@ a.sp-tile:hover .sp-text span,a.sp-tile:focus-visible .sp-text span{color:var(--
     </div>
     <div class="sms-terms">
       <h2 class="sms-h">Text message terms</h2>
-      <p>By providing your mobile phone number, you agree to receive text messages from WOW World of Wellness at the number provided, sent using an automated system. Consent is not a condition of purchase. Message frequency varies. Message and data rates may apply. Reply STOP to cancel or HELP for help. For additional assistance, contact <a href="mailto:info@wowlakenona.com">info@wowlakenona.com</a>. Carriers are not liable for any delayed or undelivered messages. See our <a href="/privacy">Privacy Policy</a> for how we handle your personal information.</p>
+      <p>By providing your mobile phone number, you agree to receive recurring automated marketing and promotional text messages from WOW World of Wellness at the number provided. Consent is not a condition of purchase. Message frequency varies. Message and data rates may apply. Reply STOP to cancel or HELP for help. For additional assistance, contact <a href="mailto:info@wowlakenona.com">info@wowlakenona.com</a>. Carriers are not liable for any delayed or undelivered messages. See our <a href="/sms-terms">SMS Terms</a> and <a href="/privacy">Privacy Policy</a> for how we handle your personal information.</p>
     </div>
   </section>
 </div>
